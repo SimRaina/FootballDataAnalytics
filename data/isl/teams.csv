@@ -1,15 +1,15 @@
-team_id,team_name,city,logo_path,coach,stadium
-1,Mumbai City FC,Mumbai,assets/logos/MumbaiCity.png,Petr Kratky ,Mumbai Football Arena
-2,Bengaluru FC,Bengaluru,assets/logos/BengaluruFC.png,Pep Munoz,Sree Kanteerava Stadium
-3,Mohun Bagan Super Giants,Kolkata,assets/logos/MohunBagan.png,Sergio Lobera,Salt Lake Stadium
-4,FC Goa,Goa,assets/logos/FCGoa.png,Manolo Ma¡rquez,Jawaharlal Nehru Stadium
-5,East Bengal FC,Kolkata,assets/logos/EastBengalFC.png,Oscar Bruzon,Salt Lake Stadium
-6,Jamshedpur FC,Jamshedpur,assets/logos/JamshedpurFC.png,Owen Coyle,JRD Tata Sports Complex
-7,Odisha FC,Bhubaneswar,assets/logos/OdishaFC.png,T G Purushothaman,Kalinga Stadium
-8,Kerala Blasters,Kochi,assets/logos/KeralaBlasters.png,Ashley Westwood,Jawaharlal Nehru Stadium
-9,Chennayin FC,Chennai,assets/logos/ChennaiyinFC.png,Clifford Miranda,Jawaharlal Nehru Stadium
-10,Punjab FC,Punjab,assets/logos/PunjabFC.png,Panagiotis Dilberis,Jawaharlal Nehru Stadium
-11,Inter Kashi,Varanasi,assets/logos/InterKashi.png,Antonio Lopez Habas,Kishore Bharati Krirangan
-12,NorthEast United,Guwahati,assets/logos/NorthEastUnitedFC.png,Juan Pedro Benali,Indira Gandhi Athletic Stadium
-13,Mohammedan SC,Kolkata,assets/logos/MohammedanSC.png,Andrey Chernyshov,Kishore Bharati Krirangan
-14,Sporting Delhi,Delhi,assets/logos/SCDelhi.png,Tomasz Tchorz ,Jawaharlal Nehru Stadium
+team_id,team_name,city,logo_path,coach,stadium,website,youtube,facebook,instagram,twitter_X
+1,Mumbai City FC,Mumbai,assets/logos/MumbaiCity.png,Petr Kratky ,Mumbai Football Arena,https://www.mumbaicityfc.com/,https://www.youtube.com/channel/UCaBoADTwZHQz-dyvtepJL3A,https://www.facebook.com/MumbaiCityFC/,https://www.instagram.com/mumbaicityfc/,https://x.com/mumbaicityfc
+2,Bengaluru FC,Bengaluru,assets/logos/BengaluruFC.png,Pep Munoz,Sree Kanteerava Stadium,https://www.bengalurufc.com/,https://www.youtube.com/@bengalurufctv,https://www.instagram.com/bengalurufc/?igsh=N2R0NHd2Z2k3Y3c3,https://www.instagram.com/bengalurufc/?igsh=N2R0NHd2Z2k3Y3c3,https://x.com/bengalurufc?t=uG-AbJsl26erc6fkzyuTQg&s=08
+3,Mohun Bagan Super Giants,Kolkata,assets/logos/MohunBagan.png,Sergio Lobera,Salt Lake Stadium,,https://www.youtube.com/channel/UCiePrR7_GbDltlbjOvDzUbg,https://www.facebook.com/mohunbagansgofficial/,https://www.instagram.com/mohunbagansg/,https://x.com/Mohun_Bagan
+4,FC Goa,Goa,assets/logos/FCGoa.png,Manolo Ma¡rquez,Jawaharlal Nehru Stadium,https://fcgoa.in/,https://www.youtube.com/channel/UCiIB2oS367YVFOYT0d7qUkg,https://www.facebook.com/FCGoaOfficial/,https://www.instagram.com/fcgoaofficial/,https://x.com/FCGoaOfficial
+5,East Bengal FC,Kolkata,assets/logos/EastBengalFC.png,Oscar Bruzon,Salt Lake Stadium,https://emamieastbengal.com/,https://www.youtube.com/channel/UCVHKETki18rVaDzEmRPonDA,https://www.facebook.com/EastBengalFootballClub,https://www.instagram.com/eastbengalfootballclub/,https://x.com/eastbengal_fc
+6,Jamshedpur FC,Jamshedpur,assets/logos/JamshedpurFC.png,Owen Coyle,JRD Tata Sports Complex,https://www.fcjamshedpur.com/,https://www.youtube.com/@jamshedpur_fc,https://www.facebook.com/JamshedpurFC,https://www.instagram.com/jamshedpurfc,https://x.com/JamshedpurFC
+7,Odisha FC,Bhubaneswar,assets/logos/OdishaFC.png,T G Purushothaman,Kalinga Stadium,https://www.odishafc.com/,https://www.youtube.com/c/OdishaFCTV,https://www.facebook.com/OdishaFCOfficial/,https://www.instagram.com/odishafcofficial,https://x.com/odishafc
+8,Kerala Blasters,Kochi,assets/logos/KeralaBlasters.png,Ashley Westwood,Jawaharlal Nehru Stadium,https://keralablastersfc.in/,https://www.youtube.com/@keralablasters.,https://www.facebook.com/keralablasters,https://www.instagram.com/keralablasters,https://x.com/KeralaBlasters
+9,Chennayin FC,Chennai,assets/logos/ChennaiyinFC.png,Clifford Miranda,Jawaharlal Nehru Stadium,,https://www.youtube.com/user/ChennaiyinFC,https://www.facebook.com/ChennaiyinFC/,https://www.instagram.com/chennaiyinfc,https://x.com/chennaiyinfc
+10,Punjab FC,Punjab,assets/logos/PunjabFC.png,Panagiotis Dilberis,Jawaharlal Nehru Stadium,https://rgpunjabfc.com/,https://www.youtube.com/channel/UCcUSY0w2YneqZnIGbMmu_pQ,https://www.facebook.com/RGPunjabFC,https://www.instagram.com/rgpunjabfc/,https://x.com/RGPunjabFC
+11,Inter Kashi,Varanasi,assets/logos/InterKashi.png,Antonio Lopez Habas,Kishore Bharati Krirangan,https://www.interkashi.com/,https://www.youtube.com/@Inter_Kashi,https://www.facebook.com/InterKashi,https://www.instagram.com/interkashi/,https://x.com/InterKashi
+12,NorthEast United,Guwahati,assets/logos/NorthEastUnitedFC.png,Juan Pedro Benali,Indira Gandhi Athletic Stadium,https://www.neutdfc.com/,https://www.youtube.com/user/northeastunitedfc,https://www.facebook.com/neutdfc8/,http://instagram.com/northeastunitedfc/,https://x.com/NEUtdFC
+13,Mohammedan SC,Kolkata,assets/logos/MohammedanSC.png,Andrey Chernyshov,Kishore Bharati Krirangan,,https://www.youtube.com/@TheBlackAndWhiteBrigade,https://www.facebook.com/MohammedanS.C.Official,https://www.instagram.com/mohammedansc_official/,https://x.com/MohammedanSC
+14,Sporting Delhi,Delhi,assets/logos/SCDelhi.png,Tomasz Tchorz ,Jawaharlal Nehru Stadium,https://www.scdelhi.in/,https://www.youtube.com/@scdelhi.official,https://www.facebook.com/scdelhi,https://www.instagram.com/scdelhi.official,https://x.com/OfficialSCDelhi

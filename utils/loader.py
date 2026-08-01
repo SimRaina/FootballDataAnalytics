@@ -177,7 +177,7 @@ def load_data(force_csv=False, league_config=None):
                 data["players"],
                 data["matches"],
                 data["seasons"],
-                data.get("teams_socials", pd.DataFrame()),
+                data["teams"],
             )
         except Exception:
             # Fall back to CSV if pickle is corrupted or version-mismatched
@@ -189,12 +189,8 @@ def load_data(force_csv=False, league_config=None):
         players = pd.read_csv(data_dir / "players.csv", encoding=CSV_ENCODING, low_memory=False)
         matches = pd.read_csv(data_dir / "matches.csv", encoding=CSV_ENCODING, low_memory=False, parse_dates=["date"], dayfirst=True)
         seasons = pd.read_csv(data_dir / "seasons.csv", encoding=CSV_ENCODING, low_memory=False)
-        teams_socials_path = data_dir / "teams_socials.csv"
-        teams_socials = (
-            pd.read_csv(teams_socials_path, encoding=CSV_ENCODING, low_memory=False)
-            if teams_socials_path.exists()
-            else pd.DataFrame()
-        )
+        # Social columns are now part of teams.csv
+        teams_socials = teams
     except Exception as exc:
         st.error(f"Failed to load data files: {exc}")
         st.stop()
@@ -233,7 +229,6 @@ def load_data(force_csv=False, league_config=None):
                 "players": players,
                 "matches": matches,
                 "seasons": seasons,
-                "teams_socials": teams_socials,
             }
             pd.to_pickle(processed, processed_cache)
         except Exception:

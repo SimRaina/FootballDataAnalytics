@@ -90,10 +90,9 @@ with col2:
 
 st.markdown("---")
 
-# Social Media Links
-team_social = teams_socials[teams_socials["team_name"] == team_selected]
-if len(team_social) > 0:
-    team_social = team_social.iloc[0]
+# Social Media Links — social columns are now in teams.csv
+team_social = team_info
+if True:
     st.subheader("📱 Team Socials")
     
     social_cols = st.columns(5)
