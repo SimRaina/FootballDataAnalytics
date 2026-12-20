@@ -71,7 +71,7 @@ The project includes comprehensive smoke tests that validate:
 - Streamlit elements and tabs execute without uncaught exceptions
 
 ```bash
-python -m unittest tests/smoke_test.py
+python -m unittest discover -s tests -p "*_test.py"
 ```
 
 ### Automated testing with GitHub Actions
