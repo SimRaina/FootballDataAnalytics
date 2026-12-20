@@ -49,6 +49,22 @@ class ApplicationSmokeTest(unittest.TestCase):
         dropdown_team_names = set(team_selectors[0].options)
         self.assertEqual(team_names, dropdown_team_names)
 
+    def test_churchill_brothers_players_match_team_name_and_season(self):
+        from utils.loader import get_current_season, get_players_for_season, load_data
+
+        teams, players, matches, seasons, _ = load_data(force_csv=True)
+        current_season = get_current_season()
+        season_players = get_players_for_season(players, current_season)
+
+        churchill_team = teams[
+            teams["team_name"].astype(str).str.contains("Churchill", case=False, na=False)
+        ].iloc[0]["team_name"]
+        churchill_players = season_players[
+            season_players["team"].astype(str) == str(churchill_team)
+        ]
+
+        self.assertGreater(len(churchill_players), 0)
+
 
 if __name__ == "__main__":
     unittest.main()

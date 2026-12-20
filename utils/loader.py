@@ -13,6 +13,8 @@ TEAM_NAME_ALIASES = {
     "Inter Kashi FC": "Inter Kashi",
     "SC Delhi": "Sporting Delhi",
     "Sporting Delhi": "Sporting Delhi",
+    "Churchill Brothers": "Churchill Brothers SC Goa",
+    "Churchill Brothers SC Goa": "Churchill Brothers SC Goa",
 }
 
 # Absolute project root — works regardless of working directory (fixes Cloud path issues)
@@ -178,6 +180,12 @@ def load_data(force_csv=False, league_config=None):
     processed_cache = data_dir / "processed.pkl"
 
     if use_pickle and processed_cache.exists() and not force_csv:
+        csv_files = [data_dir / filename for filename in required_files]
+        cache_is_stale = any(csv_file.stat().st_mtime > processed_cache.stat().st_mtime for csv_file in csv_files)
+    else:
+        cache_is_stale = True
+
+    if use_pickle and processed_cache.exists() and not force_csv and not cache_is_stale:
         try:
             data = pd.read_pickle(processed_cache)
             return (
