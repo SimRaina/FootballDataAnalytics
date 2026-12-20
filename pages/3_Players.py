@@ -1,8 +1,9 @@
 import streamlit as st
 import plotly.express as px
-from utils.loader import load_data
+from utils.loader import load_data, get_current_season, get_available_seasons, get_players_for_season
 
 teams, players, matches, seasons, teams_socials = load_data()
+current_season = get_current_season()
 st.markdown("""
     <style>
     body {
@@ -17,6 +18,14 @@ st.markdown("""
     </style>
 """, unsafe_allow_html=True)
 st.title("👤 Players")
+
+available_seasons = get_available_seasons(matches, seasons)
+selected_season = st.selectbox(
+    "Select Season",
+    available_seasons,
+    index=available_seasons.index(current_season) if current_season in available_seasons else 0,
+)
+players = get_players_for_season(players, selected_season)
 
 # Filters
 col1, col2, col3, col4 = st.columns(4)

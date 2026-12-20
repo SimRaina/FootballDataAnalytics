@@ -1,324 +1,647 @@
-player_id,name,team,position,goals,assists,minutes,nationality,age
-1,Gurpreet Singh Sandhu,Bengaluru FC,Goalkeeper,0,0,1170,India,33
-2,Konsham Singh,Bengaluru FC,Defender,0,0,1125,India,28
-3,Brían Sánchez,Bengaluru FC,Midfielder,4,0,1043,Argentina,32
-4,Ryan Williams,Bengaluru FC,Forward,4,0,1029,India,31
-5,Roshan Singh,Bengaluru FC,Defender,0,0,998,India,26
-6,Rahul Bheke,Bengaluru FC,Defender,0,0,990,India,34
-7,Lalremtluanga Fanai,Bengaluru FC,Midfielder,0,4,871,India,20
-8,Nikhil Poojari,Bengaluru FC,Defender,0,2,859,India,29
-9,Sirojiddin Quziyev,Bengaluru FC,Midfielder,0,1,848,Uzbekistan,28
-10,Ashique Kuruniyan,Bengaluru FC,Forward,3,1,796,India,28
-11,Suresh Singh,Bengaluru FC,Midfielder,1,0,728,India,24
-12,Sunil Chhetri,Bengaluru FC,Forward,2,0,678,India,40
-13,Siva Sakthi,Bengaluru FC,Forward,1,0,331,India,24
-14,Ricky Meetei,Bengaluru FC,Defender,0,0,355,India,18
-15,Namgyal Bhutia,Bengaluru FC,Midfielder,1,0,223,India,25
-16,Bungson Singh,Bengaluru FC,Defender,0,0,180,India,18
-17,Soham Varshneya,Bengaluru FC,Forward,0,1,244,India,20
-18,Chingangbam Shivaldo,Bengaluru FC,Defender,0,0,89,India,21
-19,Vinith Venkatesh,Bengaluru FC,Midfielder,0,0,93,India,20
-20,Monirul Molla,Bengaluru FC,Forward,0,0,72,India,20
-21,Rishi Singh,Bengaluru FC,Midfielder,0,0,42,India,24
-22,Kelvin Singh,Bengaluru FC,Forward,0,0,25,India,19
-23,Serto Kom,Bengaluru FC,Forward,1,0,24,India,21
-24,Mohammad Nawaz,Chennaiyin FC,Goalkeeper,0,0,1112,India,25
-25,Alberto Noguera,Chennaiyin FC,Midfielder,0,3,1068,Spain,35
-26,Pritam Kotal,Chennaiyin FC,Defender,0,0,1041,India,31
-27,Irfan Yadwad,Chennaiyin FC,Midfielder,2,0,985,India,24
-28,Laldinliana Renthlei,Chennaiyin FC,Defender,1,1,954,India,26
-29,Mandar Rao Dessai,Chennaiyin FC,Defender,0,1,952,India,33
-30,Mohammed Ali Bemammer,Chennaiyin FC,Midfielder,0,0,810,Morocco,35
-31,Lalrinliana Hnamte,Chennaiyin FC,Midfielder,0,0,800,India,22
-32,Farukh Choudhary,Chennaiyin FC,Midfielder,1,1,702,India,28
-33,Daniel Chima Chukwu,Chennaiyin FC,Forward,2,0,638,Nigeria,34
-34,Eduardo Kau,Chennaiyin FC,Defender,0,0,604,Brazil,26
-35,Imran Khan,Chennaiyin FC,Midfielder,1,0,500,India,30
-36,Elson José Dias Júnior,Chennaiyin FC,Defender,1,0,441,Brazil,34
-37,Maheson Singh,Chennaiyin FC,Midfielder,0,0,454,India,20
-38,Iñigo Martín,Chennaiyin FC,Forward,0,1,437,Spain,26
-39,Laldinpuia PC,Chennaiyin FC,Defender,0,0,437,India,28
-40,Ankit Mukherjee,Chennaiyin FC,Defender,0,0,155,India,29
-41,Klusner Pereira,Chennaiyin FC,Defender,0,0,160,India,27
-42,Vivek S,Chennaiyin FC,Midfielder,0,0,120,India,20
-43,Vignesh Dakshina Murthy,Chennaiyin FC,Defender,0,0,101,India,27
-44,Jitendra Singh,Chennaiyin FC,Midfielder,0,0,90,India,24
-45,Prakadeswaran S,Chennaiyin FC,Midfielder,1,0,155,India,19
-46,Gurkirat Singh,Chennaiyin FC,Defender,0,0,61,India,22
-47,Samik Mitra,Chennaiyin FC,Goalkeeper,0,0,58,India,24
-48,Jiteshwor Singh,Chennaiyin FC,Midfielder,0,0,35,India,23
-49,Prabhsukhan Singh,East Bengal FC,Goalkeeper,0,0,1170,India,24
-50,Bipin Singh,East Bengal FC,Midfielder,2,3,1081,India,30
-51,Jeakson Singh,East Bengal FC,Defender,0,0,1101,India,24
-52,Anwar Ali,East Bengal FC,Defender,3,1,979,India,24
-53,Mohammed Rashid,East Bengal FC,Midfielder,1,1,971,Palestine,30
-54,Miguel Figueira,East Bengal FC,Forward,2,4,955,Brazil,25
-55,Youssef Ezzejjari,East Bengal FC,Forward,11,0,837,Spain,32
-56,Vishnu PV,East Bengal FC,Midfielder,1,3,832,India,23
-57,Edmund Lalrindika,East Bengal FC,Midfielder,4,0,608,India,26
-58,Mohamad Rakip,East Bengal FC,Defender,0,0,776,India,25
-59,Kevin Sibille,East Bengal FC,Defender,0,1,630,Argentina,26
-60,Saúl Crespo,East Bengal FC,Midfielder,2,1,514,Spain,29
-61,Jay Gupta,East Bengal FC,Defender,0,1,551,India,23
-62,Lalchungnunga,East Bengal FC,Defender,0,0,421,India,24
-63,Anton Søjberg,East Bengal FC,Forward,1,0,353,Denmark,24
-64,Nanda Kumar,East Bengal FC,Midfielder,3,0,372,India,29
-65,Souvik Chakrabarti,East Bengal FC,Midfielder,0,1,355,India,38
-66,Mahesh Singh,East Bengal FC,Midfielder,0,1,116,India,26
-67,Jerry Mawihmingthanga,East Bengal FC,Forward,0,0,70,India,28
-68,David Lalhlansanga,East Bengal FC,Forward,0,0,108,India,23
-69,Martand Raina,East Bengal FC,Defender,0,0,2,India,24
-70,Sandesh Jhingan,FC Goa,Defender,1,0,1170,India,32
-71,Pol Moreno,FC Goa,Defender,2,0,1170,Spain,31
-72,Aakash Sangwan,FC Goa,Defender,0,2,1159,India,29
-73,Udanta Singh,FC Goa,Midfielder,0,0,1071,India,29
-74,Dejan Dražić,FC Goa,Midfielder,6,3,1004,Serbia,29
-75,Ayush Chhetri,FC Goa,Midfielder,0,1,970,India,22
-76,Boris Singh,FC Goa,Defender,0,0,957,India,25
-77,Hrithik Tiwari,FC Goa,Goalkeeper,0,0,900,India,23
-78,Brison Fernandes,FC Goa,Midfielder,1,2,885,India,24
-79,Muhammed Nemil,FC Goa,Forward,2,1,650,India,23
-80,Sahil Tavora,FC Goa,Midfielder,1,0,611,India,29
-81,Raynier Fernandes,FC Goa,Midfielder,0,1,490,India,29
-82,Yasir Mohammad,FC Goa,Midfielder,1,0,322,India,25
-83,Abdul Rabeeh A K,FC Goa,Midfielder,0,0,605,India,24
-84,Bob Jackson,FC Goa,Goalkeeper,0,0,270,India,20
-85,Ishan Pandita,FC Goa,Forward,0,0,201,India,27
-86,Harsh Shailesh Patre,FC Goa,Midfielder,0,0,118,India,22
-87,Ronney Willson,FC Goa,Defender,1,0,90,India,22
-88,Prachit Vishwas,FC Goa,Midfielder,0,0,47,India,19
-89,Daniel Lalhlimpuia,FC Goa,Forward,0,0,167,India,27
-90,Jerry Lalrinzuala,FC Goa,Defender,0,0,10,India,27
-91,Nim Tamang,FC Goa,Defender,0,0,3,India,29
-92,Sergio Llamas,Inter Kashi FC,Midfielder,1,0,1170,Spain,32
-93,Alfred Planas,Inter Kashi FC,Forward,5,1,1118,Spain,29
-94,Bilel Saidani,Inter Kashi FC,Defender,0,1,1099,India,32
-95,Rohit Danu,Inter Kashi FC,Midfielder,1,1,944,India,23
-96,Haobam Tomba Singh,Inter Kashi FC,Midfielder,0,1,955,India,22
-97,Wayne Vaz,Inter Kashi FC,Defender,0,0,750,India,26
-98,Nishchal Chandan,Inter Kashi FC,Defender,0,0,699,India,26
-99,Nishu Kumar,Inter Kashi FC,Defender,0,0,750,India,27
-100,Narender Gahlot,Inter Kashi FC,Defender,0,0,745,India,24
-101,Sumeet Passi,Inter Kashi FC,Midfielder,0,1,631,India,30
-102,Lluis Tarrés Campos,Inter Kashi FC,Goalkeeper,0,0,619,Spain,24
-103,Nauris Petkevičius,Inter Kashi FC,Forward,1,1,586,Lithuania,25
-104,Subham Das,Inter Kashi FC,Goalkeeper,0,0,548,India,26
-105,Mohammad Asif Khan,Inter Kashi FC,Midfielder,2,0,490,India,24
-106,David Humanes,Inter Kashi FC,Defender,0,1,406,Spain,28
-107,Prasanth Karuthadathkuni,Inter Kashi FC,Midfielder,1,0,499,India,28
-108,Prabir Das,Inter Kashi FC,Defender,0,0,238,India,31
-109,Ashish Jha,Inter Kashi FC,Forward,0,1,243,India,26
-110,Aritra Das,Inter Kashi FC,Defender,0,0,104,India,22
-111,Seiminlen Doungel,Inter Kashi FC,Forward,0,0,104,India,31
-112,Jayesh Rane,Inter Kashi FC,Forward,0,0,95,India,33
-113,Karthik Panicker,Inter Kashi FC,Midfielder,0,0,34,India,22
-114,Ashray Bardwaj,Inter Kashi FC,Defender,0,0,2,India,24
-115,Nikhil Barla,Jamshedpur FC,Defender,0,2,1170,India,21
-116,Albino Gomes,Jamshedpur FC,Goalkeeper,0,0,1170,India,31
-117,Raphaël Messi Bouli,Jamshedpur FC,Forward,2,1,1159,Cameroon,33
-118,Mohammed Sanan,Jamshedpur FC,Midfielder,2,0,1104,India,21
-119,Pratik Chowdhary,Jamshedpur FC,Defender,0,0,1097,India,35
-120,Nikola Stojanović,Jamshedpur FC,Midfielder,2,2,961,Serbia,30
-121,Stephen Eze,Jamshedpur FC,Defender,2,0,930,Nigeria,31
-122,Zothanpuia Mark,Jamshedpur FC,Defender,0,0,750,India,23
-123,Madih Talal,Jamshedpur FC,Midfielder,2,3,737,France,27
-124,Pronay Halder,Jamshedpur FC,Midfielder,0,1,612,India,32
-125,Lalhriatpuia Chawngthu,Jamshedpur FC,Midfielder,0,0,627,India,20
-126,Lazar Ćirković,Jamshedpur FC,Midfielder,0,0,437,Serbia,32
-127,Rosenberg Gabriel,Jamshedpur FC,Midfielder,0,2,420,India,26
-128,Sarthak Golui,Jamshedpur FC,Defender,1,0,420,India,27
-129,Vincy Barretto,Jamshedpur FC,Midfielder,1,0,310,India,25
-130,Rei Tachikawa,Jamshedpur FC,Midfielder,2,0,446,Japan,27
-131,Ritwik Das,Jamshedpur FC,Midfielder,1,1,346,India,28
-132,Manvir Singh,Jamshedpur FC,Midfielder,0,0,95,India,24
-133,Arsh Anwer,Kerala Blasters,Goalkeeper,0,0,1080,India,23
-134,Kévin Yoke,Kerala Blasters,Midfielder,1,2,1020,France,29
-135,Vibin Mohanan,Kerala Blasters,Midfielder,1,1,830,India,22
-136,Víctor Bertomeu,Kerala Blasters,Forward,4,0,810,Spain,32
-137,Fallou Ndiaye,Kerala Blasters,Defender,2,0,810,Senegal,23
-138,Danish Farooq,Kerala Blasters,Midfielder,0,0,711,India,29
-139,Muhammed Saheef,Kerala Blasters,Defender,0,0,676,India,22
-140,Aibanbha Dohling,Kerala Blasters,Defender,0,0,634,India,29
-141,Bikash Yumnam,Kerala Blasters,Defender,0,0,621,India,21
-142,Nihal Sudeesh,Kerala Blasters,Midfielder,1,0,541,India,24
-143,Hormipam Ruivah,Kerala Blasters,Defender,0,0,600,India,24
-144,Freddy Lallawmawma,Kerala Blasters,Midfielder,0,0,549,India,23
-145,Naocha Singh,Kerala Blasters,Defender,0,0,520,India,25
-146,Ebindas Y,Kerala Blasters,Midfielder,0,5,496,India,20
-147,Muhammad Ajsal,Kerala Blasters,Forward,1,0,433,India,22
-148,Sandeep Singh,Kerala Blasters,Defender,0,0,379,India,30
-149,Matías Hernández,Kerala Blasters,Defender,1,0,361,Spain,27
-150,Franchu Feuillassier,Kerala Blasters,Forward,2,3,360,Argentina,27
-151,Korou Singh,Kerala Blasters,Forward,0,0,270,India,18
-152,Oumar Bah,Kerala Blasters,Defender,0,0,221,Spain,30
-153,Rowllin Borges,Kerala Blasters,Midfielder,0,0,140,India,33
-154,Karim Benarif,Kerala Blasters,Midfielder,0,1,130,Morocco,32
-155,Marlon Roos Trujillo,Kerala Blasters,Midfielder,0,0,276,Germany,21
-156,Jai Quitongo,Kerala Blasters,Forward,0,1,203,Scotland,27
-157,Sachin Suresh,Kerala Blasters,Goalkeeper,0,0,90,India,24
-158,Sreekuttan MS,Kerala Blasters,Forward,1,0,102,India,20
-159,Dinesh Meitei,Mohammedan SC,Defender,0,0,1138,India,20
-160,Mahitosh Roy,Mohammedan SC,Midfielder,2,0,1084,India,26
-161,Amarjit Singh,Mohammedan SC,Midfielder,0,0,1078,India,24
-162,Sajad Hussain Parray,Mohammedan SC,Defender,0,0,959,India,22
-163,Adison Singh,Mohammedan SC,Forward,2,0,866,India,21
-164,Hira Mondal,Mohammedan SC,Defender,1,2,860,India,28
-165,Padam Chettri,Mohammedan SC,Goalkeeper,0,0,810,India,28
-166,Lalthankima,Mohammedan SC,Midfielder,1,0,755,India,19
-167,Gaurav Bora,Mohammedan SC,Defender,0,0,720,India,27
-168,Lalngaihsaka,Mohammedan SC,Forward,0,2,738,India,18
-169,Makan Chote,Mohammedan SC,Midfielder,0,1,650,India,25
-170,Lalremsanga Fanai,Mohammedan SC,Midfielder,1,0,436,India,23
-171,Juwel Mazumder,Mohammedan SC,Defender,0,0,508,India,26
-172,Israfil Dewan,Mohammedan SC,Forward,0,0,313,India,24
-173,Joseph Lalmuanawma,Mohammedan SC,Defender,0,0,310,India,20
-174,Tangva Ragui,Mohammedan SC,Midfielder,0,0,263,India,21
-175,Subhajit Bhattacharjee,Mohammedan SC,Goalkeeper,0,0,270,India,23
-176,Yash Chickro,Mohammedan SC,Midfielder,0,0,240,India,20
-177,Zodingliana Ralte,Mohammedan SC,Defender,0,0,166,India,30
-178,Fardin Molla,Mohammedan SC,Forward,0,0,322,India,23
-179,Rochharzela,Mohammedan SC,Midfielder,0,0,162,India,27
-180,Nikhil Deka,Mohammedan SC,Goalkeeper,0,0,90,India,22
-181,Maharabam Maxion,Mohammedan SC,Forward,0,0,39,India,21
-182,Jeremy Laldinpuia,Mohammedan SC,Midfielder,0,0,35,India,25
-183,Vishal Kaith,Mohun Bagan Super Giants,Goalkeeper,0,0,1170,India,29
-184,Abhishek Singh,Mohun Bagan Super Giants,Defender,0,1,1099,India,20
-185,Jamie Maclaren,Mohun Bagan Super Giants,Forward,10,0,1086,Australia,32
-186,Anirudh Thapa,Mohun Bagan Super Giants,Midfielder,0,2,968,India,27
-187,Liston Colaco,Mohun Bagan Super Giants,Midfielder,1,4,1043,India,26
-188,Subashish Bose,Mohun Bagan Super Giants,Defender,0,3,927,India,29
-189,Alberto,Mohun Bagan Super Giants,Defender,1,0,815,Spain,32
-190,Lalengmawia Apuia,Mohun Bagan Super Giants,Midfielder,0,0,754,India,24
-191,Tom Aldred,Mohun Bagan Super Giants,Defender,1,0,768,Scotland,34
-192,Robinho,Mohun Bagan Super Giants,Midfielder,3,1,561,Brazil,30
-193,Dimitri Petratos,Mohun Bagan Super Giants,Midfielder,2,3,752,Australia,32
-194,Manvir Singh,Mohun Bagan Super Giants,Midfielder,2,1,679,India,29
-195,Mehtab Singh,Mohun Bagan Super Giants,Defender,0,0,664,India,27
-196,Jason Cummings,Mohun Bagan Super Giants,Midfielder,2,0,439,Australia,29
-197,Sahal Abdul Samad,Mohun Bagan Super Giants,Midfielder,1,1,481,India,28
-198,Deepak Tangri,Mohun Bagan Super Giants,Defender,0,0,386,India,26
-199,Amey Ranawade,Mohun Bagan Super Giants,Defender,0,0,248,India,27
-200,Kiyan Nassiri,Mohun Bagan Super Giants,Forward,0,0,26,India,24
-201,Abhishek Dhananjay,Mohun Bagan Super Giants,Midfielder,0,0,4,India,24
-202,Akash Mishra,Mumbai City FC,Defender,0,2,1170,India,23
-203,Hmingthanmawia Ralte,Mumbai City FC,Defender,1,0,1169,India,25
-204,Lallianzuala Chhangte,Mumbai City FC,Midfielder,4,0,1166,India,27
-205,Nuno Reis,Mumbai City FC,Defender,0,0,1146,Portugal,34
-206,Joni Kauko,Mumbai City FC,Midfielder,0,1,1070,Finland,35
-207,Phurba Lachenpa,Mumbai City FC,Goalkeeper,0,0,990,India,27
-208,Brandon Fernandes,Mumbai City FC,Midfielder,3,1,884,India,30
-209,Lalnuntluanga,Mumbai City FC,Midfielder,0,0,701,India,25
-210,Noufal PN,Mumbai City FC,Midfielder,3,2,718,India,24
-211,Bijay Chhetri,Mumbai City FC,Defender,0,1,727,India,24
-212,Jorge Pereyra Díaz,Mumbai City FC,Forward,1,0,537,Argentina,34
-213,Vikram Singh,Mumbai City FC,Midfielder,1,1,657,India,23
-214,Sahil Panwar,Mumbai City FC,Defender,1,0,502,India,25
-215,Jorge Ortiz Mendoza,Mumbai City FC,Midfielder,0,2,457,Spain,33
-216,Zothanpuia II,Mumbai City FC,Midfielder,1,1,555,India,30
-217,Rehenesh TP,Mumbai City FC,Goalkeeper,0,0,180,India,32
-218,Ayush Chhikara,Mumbai City FC,Forward,0,0,138,India,23
-219,Franklin Nazareth,Mumbai City FC,Midfielder,0,0,50,India,21
-220,Gyamar Nikum,Mumbai City FC,Midfielder,0,0,30,India,20
-221,Amandeep,Mumbai City FC,Defender,0,0,10,India,20
-222,Sheikh Aadil,Mumbai City FC,Midfielder,0,0,4,India,19
-223,Nathan Rodrigues,Mumbai City FC,Defender,0,0,4,India,21
-224,Sanjeev Stalin,Mumbai City FC,Midfielder,0,0,4,India,24
-225,Andy,NorthEast United,Midfielder,3,0,1141,Spain,35
-226,Gurmeet Singh,NorthEast United,Goalkeeper,0,0,1080,India,25
-227,Jithin M.S.,NorthEast United,Midfielder,2,2,989,India,27
-228,Asheer Akhtar,NorthEast United,Defender,0,1,982,India,30
-229,Buanthanglun Samte,NorthEast United,Defender,0,0,892,India,25
-230,Macarton Louis Nickson,NorthEast United,Midfielder,1,0,877,India,21
-231,Mayakkannan,NorthEast United,Midfielder,0,0,818,India,28
-232,Parthib Gogoi,NorthEast United,Midfielder,2,2,787,India,22
-233,Jairo Samperio,NorthEast United,Midfielder,3,1,765,Spain,32
-234,Redeem Tlang,NorthEast United,Defender,0,0,582,India,30
-235,Soraisham Dinesh Singh,NorthEast United,Defender,1,0,543,India,27
-236,Mohammed Arshaf,NorthEast United,Midfielder,0,0,503,India,21
-237,Míchel Zabaco,NorthEast United,Defender,0,0,451,Spain,36
-238,Robin Yadav,NorthEast United,Defender,0,1,468,India,23
-239,Bekey Oram,NorthEast United,Defender,0,0,383,India,21
-240,Lalrinzuala Lalbiaknia,NorthEast United,Forward,2,2,447,India,24
-241,Thoi Singh,NorthEast United,Midfielder,0,1,340,India,21
-242,Tondonba Singh,NorthEast United,Defender,0,0,255,India,30
-243,Danny Meitei,NorthEast United,Forward,0,0,235,India,17
-244,Ankith Padmanabhan,NorthEast United,Forward,0,0,127,India,23
-245,Dipesh Chauhan,NorthEast United,Goalkeeper,0,0,90,India,21
-246,Lalbiakdika Vanlalvunga,NorthEast United,Forward,1,0,52,India,25
-247,Fredy Chawngthansanga,NorthEast United,Forward,0,0,8,India,22
-248,Thoiba Singh,Odisha FC,Defender,0,1,1170,India,22
-249,K Lalthathanga,Odisha FC,Midfielder,0,3,1160,India,27
-250,Vanlalzuidika,Odisha FC,Defender,0,1,1091,India,27
-251,Carlos Delgado,Odisha FC,Defender,1,0,1035,Spain,35
-252,Rahim Ali,Odisha FC,Forward,3,2,955,India,25
-253,Isak Vanlalruatfela,Odisha FC,Midfielder,0,0,919,India,24
-254,K Lalrinfela,Odisha FC,Midfielder,1,3,818,India,25
-255,Amrinder Singh,Odisha FC,Goalkeeper,0,0,720,India,32
-256,Rahul KP,Odisha FC,Midfielder,2,0,619,India,25
-257,Subham Bhattacharya,Odisha FC,Defender,1,0,576,India,18
-258,Suhair V.P.,Odisha FC,Forward,4,0,667,India,33
-259,Rohit Kumar,Odisha FC,Midfielder,0,0,571,India,28
-260,Edwin Sydney Vanspaul,Odisha FC,Midfielder,0,1,524,India,32
-261,Anuj Kumar,Odisha FC,Goalkeeper,0,0,360,India,27
-262,Hitesh Sharma,Odisha FC,Midfielder,0,1,390,India,27
-263,Saviour Gama,Odisha FC,Defender,0,0,273,India,28
-264,Heikrujam Singh,Odisha FC,Midfielder,0,1,217,India,18
-265,Saurabh Bhanwala,Odisha FC,Defender,0,0,140,India,25
-266,Leandro Torres,Odisha FC,Defender,0,0,139,India,25
-267,Tejas Krishna,Odisha FC,Defender,0,0,123,India,24
-268,Aphaoba Singh,Odisha FC,Midfielder,0,0,95,India,21
-269,Manas Dubey,Odisha FC,Goalkeeper,0,0,90,India,23
-270,Kartik Hantal,Odisha FC,Forward,1,0,117,India,23
-271,Jeremy Zohminghlua,Odisha FC,Defender,0,0,68,India,20
-272,Narendra Naik,Odisha FC,Midfielder,0,0,27,India,20
-273,Raj Sanyasi,Odisha FC,Defender,0,0,5,India,19
-274,Ricky John Shabong,Punjab FC,Midfielder,0,0,1164,India,22
-275,Dani Ramírez,Punjab FC,Midfielder,4,2,1060,Spain,33
-276,Arshdeep Singh,Punjab FC,Goalkeeper,0,0,1080,India,27
-277,Bijoy Varghese,Punjab FC,Defender,0,0,1080,India,25
-278,Khaiminthang Lhungdim,Punjab FC,Defender,0,1,1054,India,25
-279,Nsungusi Jnr Effiong,Punjab FC,Forward,7,2,1016,Nigeria,25
-280,Muhammed Uvais,Punjab FC,Defender,0,1,1001,India,27
-281,Samir Zeljković,Punjab FC,Midfielder,2,3,975,Bosnia and Herzegovina,27
-282,Manglenthang Kipgen,Punjab FC,Midfielder,1,2,786,India,20
-283,Bede Amarachi Osuji,Punjab FC,Midfielder,3,2,742,Nigeria,29
-284,Pablo Santos,Punjab FC,Defender,0,0,618,Brazil,33
-285,Pramveer Ranbir,Punjab FC,Defender,0,0,473,India,18
-286,Leon Augustine,Punjab FC,Midfielder,0,1,434,India,26
-287,Muhammed Suhail,Punjab FC,Midfielder,0,1,278,India,18
-288,Singamayum Shami,Punjab FC,Midfielder,0,0,197,India,18
-289,Nongmeikapam Meitei,Punjab FC,Defender,0,0,210,India,31
-290,Nikhil Prabhu,Punjab FC,Midfielder,0,0,90,India,24
-291,Sagolsem Bikash Singh,Punjab FC,Midfielder,0,0,133,India,24
-292,Vinit Rai,Punjab FC,Midfielder,0,0,110,India,27
-293,Muheet Shabir,Punjab FC,Goalkeeper,0,0,90,India,23
-294,Ninthoinganba Meetei,Punjab FC,Midfielder,0,0,118,India,24
-295,Princeton Rebello,Punjab FC,Midfielder,0,0,50,India,26
-296,Likmabam Rakesh,Punjab FC,Defender,0,0,34,India,22
-297,Ranjeet Singh,Punjab FC,Forward,0,0,9,India,30
-298,Augustine Lalrochana,SC Delhi,Midfielder,1,1,1166,India,20
-299,Manoj Mohammed,SC Delhi,Defender,1,0,1125,India,26
-300,Abdul-Halik Hudu,SC Delhi,Midfielder,0,2,1097,Ghana,25
-301,Lamgoulen Hangshing,SC Delhi,Midfielder,0,1,1093,India,27
-302,Joseph Sunny,SC Delhi,Forward,3,2,870,India,21
-303,Nora Fernandes,SC Delhi,Goalkeeper,0,0,990,India,27
-304,Matija Babović,SC Delhi,Forward,5,1,892,Serbia,26
-305,Rafael Ribeiro,SC Delhi,Defender,0,1,900,Brazil,29
-306,Ousmane Fané,SC Delhi,Midfielder,0,0,807,France,31
-307,Mohammed Aimen,SC Delhi,Forward,2,2,776,India,22
-308,Alex Saji,SC Delhi,Defender,0,0,630,India,25
-309,Clarence Fernandes,SC Delhi,Defender,1,0,449,India,21
-310,Sourav,SC Delhi,Midfielder,0,0,373,India,24
-311,Mohammed Azhar,SC Delhi,Midfielder,0,0,349,India,22
-312,Devendra Murgaokar,SC Delhi,Forward,0,0,371,India,26
-313,Ashutosh Mehta,SC Delhi,Defender,0,0,188,India,34
-314,Vishal Yadav,SC Delhi,Goalkeeper,0,0,180,India,23
-315,Ramhlunchhunga,SC Delhi,Forward,0,0,157,India,24
-316,Julio Rivas,SC Delhi,Forward,0,0,118,Paraguay,26
-317,Ayush Adhikari,SC Delhi,Midfielder,0,0,107,India,25
-318,Ebenezer Amoh,SC Delhi,Midfielder,0,0,74,Ghana,21
-319,Sanatomba Singh,SC Delhi,Defender,0,0,80,India,19
-320,Alan Saji,SC Delhi,Forward,0,0,45,India,19
-321,Isaac Vanmalsawma,SC Delhi,Midfielder,0,0,30,India,28
-322,Akshat Mehra,SC Delhi,Defender,0,0,1,India,19
-323,Kharon Subba,SC Delhi,Midfielder,0,0,1,India,19
+player_id,season,name,team,position,goals,assists,minutes,nationality,age
+1,2025-26,Gurpreet Singh Sandhu,Bengaluru FC,Goalkeeper,0,0,1170,India,33
+2,2025-26,Konsham Singh,Bengaluru FC,Defender,0,0,1125,India,28
+3,2025-26,Brían Sánchez,Bengaluru FC,Midfielder,4,0,1043,Argentina,32
+4,2025-26,Ryan Williams,Bengaluru FC,Forward,4,0,1029,India,31
+5,2025-26,Roshan Singh,Bengaluru FC,Defender,0,0,998,India,26
+6,2025-26,Rahul Bheke,Bengaluru FC,Defender,0,0,990,India,34
+7,2025-26,Lalremtluanga Fanai,Bengaluru FC,Midfielder,0,4,871,India,20
+8,2025-26,Nikhil Poojari,Bengaluru FC,Defender,0,2,859,India,29
+9,2025-26,Sirojiddin Quziyev,Bengaluru FC,Midfielder,0,1,848,Uzbekistan,28
+10,2025-26,Ashique Kuruniyan,Bengaluru FC,Forward,3,1,796,India,28
+11,2025-26,Suresh Singh,Bengaluru FC,Midfielder,1,0,728,India,24
+12,2025-26,Sunil Chhetri,Bengaluru FC,Forward,2,0,678,India,40
+13,2025-26,Siva Sakthi,Bengaluru FC,Forward,1,0,331,India,24
+14,2025-26,Ricky Meetei,Bengaluru FC,Defender,0,0,355,India,18
+15,2025-26,Namgyal Bhutia,Bengaluru FC,Midfielder,1,0,223,India,25
+16,2025-26,Bungson Singh,Bengaluru FC,Defender,0,0,180,India,18
+17,2025-26,Soham Varshneya,Bengaluru FC,Forward,0,1,244,India,20
+18,2025-26,Chingangbam Shivaldo,Bengaluru FC,Defender,0,0,89,India,21
+19,2025-26,Vinith Venkatesh,Bengaluru FC,Midfielder,0,0,93,India,20
+20,2025-26,Monirul Molla,Bengaluru FC,Forward,0,0,72,India,20
+21,2025-26,Rishi Singh,Bengaluru FC,Midfielder,0,0,42,India,24
+22,2025-26,Kelvin Singh,Bengaluru FC,Forward,0,0,25,India,19
+23,2025-26,Serto Kom,Bengaluru FC,Forward,1,0,24,India,21
+24,2025-26,Mohammad Nawaz,Chennaiyin FC,Goalkeeper,0,0,1112,India,25
+25,2025-26,Alberto Noguera,Chennaiyin FC,Midfielder,0,3,1068,Spain,35
+26,2025-26,Pritam Kotal,Chennaiyin FC,Defender,0,0,1041,India,31
+27,2025-26,Irfan Yadwad,Chennaiyin FC,Midfielder,2,0,985,India,24
+28,2025-26,Laldinliana Renthlei,Chennaiyin FC,Defender,1,1,954,India,26
+29,2025-26,Mandar Rao Dessai,Chennaiyin FC,Defender,0,1,952,India,33
+30,2025-26,Mohammed Ali Bemammer,Chennaiyin FC,Midfielder,0,0,810,Morocco,35
+31,2025-26,Lalrinliana Hnamte,Chennaiyin FC,Midfielder,0,0,800,India,22
+32,2025-26,Farukh Choudhary,Chennaiyin FC,Midfielder,1,1,702,India,28
+33,2025-26,Daniel Chima Chukwu,Chennaiyin FC,Forward,2,0,638,Nigeria,34
+34,2025-26,Eduardo Kau,Chennaiyin FC,Defender,0,0,604,Brazil,26
+35,2025-26,Imran Khan,Chennaiyin FC,Midfielder,1,0,500,India,30
+36,2025-26,Elson José Dias Júnior,Chennaiyin FC,Defender,1,0,441,Brazil,34
+37,2025-26,Maheson Singh,Chennaiyin FC,Midfielder,0,0,454,India,20
+38,2025-26,Iñigo Martín,Chennaiyin FC,Forward,0,1,437,Spain,26
+39,2025-26,Laldinpuia PC,Chennaiyin FC,Defender,0,0,437,India,28
+40,2025-26,Ankit Mukherjee,Chennaiyin FC,Defender,0,0,155,India,29
+41,2025-26,Klusner Pereira,Chennaiyin FC,Defender,0,0,160,India,27
+42,2025-26,Vivek S,Chennaiyin FC,Midfielder,0,0,120,India,20
+43,2025-26,Vignesh Dakshina Murthy,Chennaiyin FC,Defender,0,0,101,India,27
+44,2025-26,Jitendra Singh,Chennaiyin FC,Midfielder,0,0,90,India,24
+45,2025-26,Prakadeswaran S,Chennaiyin FC,Midfielder,1,0,155,India,19
+46,2025-26,Gurkirat Singh,Chennaiyin FC,Defender,0,0,61,India,22
+47,2025-26,Samik Mitra,Chennaiyin FC,Goalkeeper,0,0,58,India,24
+48,2025-26,Jiteshwor Singh,Chennaiyin FC,Midfielder,0,0,35,India,23
+49,2025-26,Prabhsukhan Singh,East Bengal FC,Goalkeeper,0,0,1170,India,24
+50,2025-26,Bipin Singh,East Bengal FC,Midfielder,2,3,1081,India,30
+51,2025-26,Jeakson Singh,East Bengal FC,Defender,0,0,1101,India,24
+52,2025-26,Anwar Ali,East Bengal FC,Defender,3,1,979,India,24
+53,2025-26,Mohammed Rashid,East Bengal FC,Midfielder,1,1,971,Palestine,30
+54,2025-26,Miguel Figueira,East Bengal FC,Forward,2,4,955,Brazil,25
+55,2025-26,Youssef Ezzejjari,East Bengal FC,Forward,11,0,837,Spain,32
+56,2025-26,Vishnu PV,East Bengal FC,Midfielder,1,3,832,India,23
+57,2025-26,Edmund Lalrindika,East Bengal FC,Midfielder,4,0,608,India,26
+58,2025-26,Mohamad Rakip,East Bengal FC,Defender,0,0,776,India,25
+59,2025-26,Kevin Sibille,East Bengal FC,Defender,0,1,630,Argentina,26
+60,2025-26,Saúl Crespo,East Bengal FC,Midfielder,2,1,514,Spain,29
+61,2025-26,Jay Gupta,East Bengal FC,Defender,0,1,551,India,23
+62,2025-26,Lalchungnunga,East Bengal FC,Defender,0,0,421,India,24
+63,2025-26,Anton Søjberg,East Bengal FC,Forward,1,0,353,Denmark,24
+64,2025-26,Nanda Kumar,East Bengal FC,Midfielder,3,0,372,India,29
+65,2025-26,Souvik Chakrabarti,East Bengal FC,Midfielder,0,1,355,India,38
+66,2025-26,Mahesh Singh,East Bengal FC,Midfielder,0,1,116,India,26
+67,2025-26,Jerry Mawihmingthanga,East Bengal FC,Forward,0,0,70,India,28
+68,2025-26,David Lalhlansanga,East Bengal FC,Forward,0,0,108,India,23
+69,2025-26,Martand Raina,East Bengal FC,Defender,0,0,2,India,24
+70,2025-26,Sandesh Jhingan,FC Goa,Defender,1,0,1170,India,32
+71,2025-26,Pol Moreno,FC Goa,Defender,2,0,1170,Spain,31
+72,2025-26,Aakash Sangwan,FC Goa,Defender,0,2,1159,India,29
+73,2025-26,Udanta Singh,FC Goa,Midfielder,0,0,1071,India,29
+74,2025-26,Dejan Dražić,FC Goa,Midfielder,6,3,1004,Serbia,29
+75,2025-26,Ayush Chhetri,FC Goa,Midfielder,0,1,970,India,22
+76,2025-26,Boris Singh,FC Goa,Defender,0,0,957,India,25
+77,2025-26,Hrithik Tiwari,FC Goa,Goalkeeper,0,0,900,India,23
+78,2025-26,Brison Fernandes,FC Goa,Midfielder,1,2,885,India,24
+79,2025-26,Muhammed Nemil,FC Goa,Forward,2,1,650,India,23
+80,2025-26,Sahil Tavora,FC Goa,Midfielder,1,0,611,India,29
+81,2025-26,Raynier Fernandes,FC Goa,Midfielder,0,1,490,India,29
+82,2025-26,Yasir Mohammad,FC Goa,Midfielder,1,0,322,India,25
+83,2025-26,Abdul Rabeeh A K,FC Goa,Midfielder,0,0,605,India,24
+84,2025-26,Bob Jackson,FC Goa,Goalkeeper,0,0,270,India,20
+85,2025-26,Ishan Pandita,FC Goa,Forward,0,0,201,India,27
+86,2025-26,Harsh Shailesh Patre,FC Goa,Midfielder,0,0,118,India,22
+87,2025-26,Ronney Willson,FC Goa,Defender,1,0,90,India,22
+88,2025-26,Prachit Vishwas,FC Goa,Midfielder,0,0,47,India,19
+89,2025-26,Daniel Lalhlimpuia,FC Goa,Forward,0,0,167,India,27
+90,2025-26,Jerry Lalrinzuala,FC Goa,Defender,0,0,10,India,27
+91,2025-26,Nim Tamang,FC Goa,Defender,0,0,3,India,29
+92,2025-26,Sergio Llamas,Inter Kashi,Midfielder,1,0,1170,Spain,32
+93,2025-26,Alfred Planas,Inter Kashi,Forward,5,1,1118,Spain,29
+94,2025-26,Bilel Saidani,Inter Kashi,Defender,0,1,1099,India,32
+95,2025-26,Rohit Danu,Inter Kashi,Midfielder,1,1,944,India,23
+96,2025-26,Haobam Tomba Singh,Inter Kashi,Midfielder,0,1,955,India,22
+97,2025-26,Wayne Vaz,Inter Kashi,Defender,0,0,750,India,26
+98,2025-26,Nishchal Chandan,Inter Kashi,Defender,0,0,699,India,26
+99,2025-26,Nishu Kumar,Inter Kashi,Defender,0,0,750,India,27
+100,2025-26,Narender Gahlot,Inter Kashi,Defender,0,0,745,India,24
+101,2025-26,Sumeet Passi,Inter Kashi,Midfielder,0,1,631,India,30
+102,2025-26,Lluis Tarrés Campos,Inter Kashi,Goalkeeper,0,0,619,Spain,24
+103,2025-26,Nauris Petkevičius,Inter Kashi,Forward,1,1,586,Lithuania,25
+104,2025-26,Subham Das,Inter Kashi,Goalkeeper,0,0,548,India,26
+105,2025-26,Mohammad Asif Khan,Inter Kashi,Midfielder,2,0,490,India,24
+106,2025-26,David Humanes,Inter Kashi,Defender,0,1,406,Spain,28
+107,2025-26,Prasanth Karuthadathkuni,Inter Kashi,Midfielder,1,0,499,India,28
+108,2025-26,Prabir Das,Inter Kashi,Defender,0,0,238,India,31
+109,2025-26,Ashish Jha,Inter Kashi,Forward,0,1,243,India,26
+110,2025-26,Aritra Das,Inter Kashi,Defender,0,0,104,India,22
+111,2025-26,Seiminlen Doungel,Inter Kashi,Forward,0,0,104,India,31
+112,2025-26,Jayesh Rane,Inter Kashi,Forward,0,0,95,India,33
+113,2025-26,Karthik Panicker,Inter Kashi,Midfielder,0,0,34,India,22
+114,2025-26,Ashray Bardwaj,Inter Kashi,Defender,0,0,2,India,24
+115,2025-26,Nikhil Barla,Jamshedpur FC,Defender,0,2,1170,India,21
+116,2025-26,Albino Gomes,Jamshedpur FC,Goalkeeper,0,0,1170,India,31
+117,2025-26,Raphaël Messi Bouli,Jamshedpur FC,Forward,2,1,1159,Cameroon,33
+118,2025-26,Mohammed Sanan,Jamshedpur FC,Midfielder,2,0,1104,India,21
+119,2025-26,Pratik Chowdhary,Jamshedpur FC,Defender,0,0,1097,India,35
+120,2025-26,Nikola Stojanović,Jamshedpur FC,Midfielder,2,2,961,Serbia,30
+121,2025-26,Stephen Eze,Jamshedpur FC,Defender,2,0,930,Nigeria,31
+122,2025-26,Zothanpuia Mark,Jamshedpur FC,Defender,0,0,750,India,23
+123,2025-26,Madih Talal,Jamshedpur FC,Midfielder,2,3,737,France,27
+124,2025-26,Pronay Halder,Jamshedpur FC,Midfielder,0,1,612,India,32
+125,2025-26,Lalhriatpuia Chawngthu,Jamshedpur FC,Midfielder,0,0,627,India,20
+126,2025-26,Lazar Ćirković,Jamshedpur FC,Midfielder,0,0,437,Serbia,32
+127,2025-26,Rosenberg Gabriel,Jamshedpur FC,Midfielder,0,2,420,India,26
+128,2025-26,Sarthak Golui,Jamshedpur FC,Defender,1,0,420,India,27
+129,2025-26,Vincy Barretto,Jamshedpur FC,Midfielder,1,0,310,India,25
+130,2025-26,Rei Tachikawa,Jamshedpur FC,Midfielder,2,0,446,Japan,27
+131,2025-26,Ritwik Das,Jamshedpur FC,Midfielder,1,1,346,India,28
+132,2025-26,Manvir Singh,Jamshedpur FC,Midfielder,0,0,95,India,24
+133,2025-26,Arsh Anwer,Kerala Blasters,Goalkeeper,0,0,1080,India,23
+134,2025-26,Kévin Yoke,Kerala Blasters,Midfielder,1,2,1020,France,29
+135,2025-26,Vibin Mohanan,Kerala Blasters,Midfielder,1,1,830,India,22
+136,2025-26,Víctor Bertomeu,Kerala Blasters,Forward,4,0,810,Spain,32
+137,2025-26,Fallou Ndiaye,Kerala Blasters,Defender,2,0,810,Senegal,23
+138,2025-26,Danish Farooq,Kerala Blasters,Midfielder,0,0,711,India,29
+139,2025-26,Muhammed Saheef,Kerala Blasters,Defender,0,0,676,India,22
+140,2025-26,Aibanbha Dohling,Kerala Blasters,Defender,0,0,634,India,29
+141,2025-26,Bikash Yumnam,Kerala Blasters,Defender,0,0,621,India,21
+142,2025-26,Nihal Sudeesh,Kerala Blasters,Midfielder,1,0,541,India,24
+143,2025-26,Hormipam Ruivah,Kerala Blasters,Defender,0,0,600,India,24
+144,2025-26,Freddy Lallawmawma,Kerala Blasters,Midfielder,0,0,549,India,23
+145,2025-26,Naocha Singh,Kerala Blasters,Defender,0,0,520,India,25
+146,2025-26,Ebindas Y,Kerala Blasters,Midfielder,0,5,496,India,20
+147,2025-26,Muhammad Ajsal,Kerala Blasters,Forward,1,0,433,India,22
+148,2025-26,Sandeep Singh,Kerala Blasters,Defender,0,0,379,India,30
+149,2025-26,Matías Hernández,Kerala Blasters,Defender,1,0,361,Spain,27
+150,2025-26,Franchu Feuillassier,Kerala Blasters,Forward,2,3,360,Argentina,27
+151,2025-26,Korou Singh,Kerala Blasters,Forward,0,0,270,India,18
+152,2025-26,Oumar Bah,Kerala Blasters,Defender,0,0,221,Spain,30
+153,2025-26,Rowllin Borges,Kerala Blasters,Midfielder,0,0,140,India,33
+154,2025-26,Karim Benarif,Kerala Blasters,Midfielder,0,1,130,Morocco,32
+155,2025-26,Marlon Roos Trujillo,Kerala Blasters,Midfielder,0,0,276,Germany,21
+156,2025-26,Jai Quitongo,Kerala Blasters,Forward,0,1,203,Scotland,27
+157,2025-26,Sachin Suresh,Kerala Blasters,Goalkeeper,0,0,90,India,24
+158,2025-26,Sreekuttan MS,Kerala Blasters,Forward,1,0,102,India,20
+159,2025-26,Dinesh Meitei,Mohammedan SC,Defender,0,0,1138,India,20
+160,2025-26,Mahitosh Roy,Mohammedan SC,Midfielder,2,0,1084,India,26
+161,2025-26,Amarjit Singh,Mohammedan SC,Midfielder,0,0,1078,India,24
+162,2025-26,Sajad Hussain Parray,Mohammedan SC,Defender,0,0,959,India,22
+163,2025-26,Adison Singh,Mohammedan SC,Forward,2,0,866,India,21
+164,2025-26,Hira Mondal,Mohammedan SC,Defender,1,2,860,India,28
+165,2025-26,Padam Chettri,Mohammedan SC,Goalkeeper,0,0,810,India,28
+166,2025-26,Lalthankima,Mohammedan SC,Midfielder,1,0,755,India,19
+167,2025-26,Gaurav Bora,Mohammedan SC,Defender,0,0,720,India,27
+168,2025-26,Lalngaihsaka,Mohammedan SC,Forward,0,2,738,India,18
+169,2025-26,Makan Chote,Mohammedan SC,Midfielder,0,1,650,India,25
+170,2025-26,Lalremsanga Fanai,Mohammedan SC,Midfielder,1,0,436,India,23
+171,2025-26,Juwel Mazumder,Mohammedan SC,Defender,0,0,508,India,26
+172,2025-26,Israfil Dewan,Mohammedan SC,Forward,0,0,313,India,24
+173,2025-26,Joseph Lalmuanawma,Mohammedan SC,Defender,0,0,310,India,20
+174,2025-26,Tangva Ragui,Mohammedan SC,Midfielder,0,0,263,India,21
+175,2025-26,Subhajit Bhattacharjee,Mohammedan SC,Goalkeeper,0,0,270,India,23
+176,2025-26,Yash Chickro,Mohammedan SC,Midfielder,0,0,240,India,20
+177,2025-26,Zodingliana Ralte,Mohammedan SC,Defender,0,0,166,India,30
+178,2025-26,Fardin Molla,Mohammedan SC,Forward,0,0,322,India,23
+179,2025-26,Rochharzela,Mohammedan SC,Midfielder,0,0,162,India,27
+180,2025-26,Nikhil Deka,Mohammedan SC,Goalkeeper,0,0,90,India,22
+181,2025-26,Maharabam Maxion,Mohammedan SC,Forward,0,0,39,India,21
+182,2025-26,Jeremy Laldinpuia,Mohammedan SC,Midfielder,0,0,35,India,25
+183,2025-26,Vishal Kaith,Mohun Bagan Super Giants,Goalkeeper,0,0,1170,India,29
+184,2025-26,Abhishek Singh,Mohun Bagan Super Giants,Defender,0,1,1099,India,20
+185,2025-26,Jamie Maclaren,Mohun Bagan Super Giants,Forward,10,0,1086,Australia,32
+186,2025-26,Anirudh Thapa,Mohun Bagan Super Giants,Midfielder,0,2,968,India,27
+187,2025-26,Liston Colaco,Mohun Bagan Super Giants,Midfielder,1,4,1043,India,26
+188,2025-26,Subashish Bose,Mohun Bagan Super Giants,Defender,0,3,927,India,29
+189,2025-26,Alberto,Mohun Bagan Super Giants,Defender,1,0,815,Spain,32
+190,2025-26,Lalengmawia Apuia,Mohun Bagan Super Giants,Midfielder,0,0,754,India,24
+191,2025-26,Tom Aldred,Mohun Bagan Super Giants,Defender,1,0,768,Scotland,34
+192,2025-26,Robinho,Mohun Bagan Super Giants,Midfielder,3,1,561,Brazil,30
+193,2025-26,Dimitri Petratos,Mohun Bagan Super Giants,Midfielder,2,3,752,Australia,32
+194,2025-26,Manvir Singh,Mohun Bagan Super Giants,Midfielder,2,1,679,India,29
+195,2025-26,Mehtab Singh,Mohun Bagan Super Giants,Defender,0,0,664,India,27
+196,2025-26,Jason Cummings,Mohun Bagan Super Giants,Midfielder,2,0,439,Australia,29
+197,2025-26,Sahal Abdul Samad,Mohun Bagan Super Giants,Midfielder,1,1,481,India,28
+198,2025-26,Deepak Tangri,Mohun Bagan Super Giants,Defender,0,0,386,India,26
+199,2025-26,Amey Ranawade,Mohun Bagan Super Giants,Defender,0,0,248,India,27
+200,2025-26,Kiyan Nassiri,Mohun Bagan Super Giants,Forward,0,0,26,India,24
+201,2025-26,Abhishek Dhananjay,Mohun Bagan Super Giants,Midfielder,0,0,4,India,24
+202,2025-26,Akash Mishra,Mumbai City FC,Defender,0,2,1170,India,23
+203,2025-26,Hmingthanmawia Ralte,Mumbai City FC,Defender,1,0,1169,India,25
+204,2025-26,Lallianzuala Chhangte,Mumbai City FC,Midfielder,4,0,1166,India,27
+205,2025-26,Nuno Reis,Mumbai City FC,Defender,0,0,1146,Portugal,34
+206,2025-26,Joni Kauko,Mumbai City FC,Midfielder,0,1,1070,Finland,35
+207,2025-26,Phurba Lachenpa,Mumbai City FC,Goalkeeper,0,0,990,India,27
+208,2025-26,Brandon Fernandes,Mumbai City FC,Midfielder,3,1,884,India,30
+209,2025-26,Lalnuntluanga,Mumbai City FC,Midfielder,0,0,701,India,25
+210,2025-26,Noufal PN,Mumbai City FC,Midfielder,3,2,718,India,24
+211,2025-26,Bijay Chhetri,Mumbai City FC,Defender,0,1,727,India,24
+212,2025-26,Jorge Pereyra Díaz,Mumbai City FC,Forward,1,0,537,Argentina,34
+213,2025-26,Vikram Singh,Mumbai City FC,Midfielder,1,1,657,India,23
+214,2025-26,Sahil Panwar,Mumbai City FC,Defender,1,0,502,India,25
+215,2025-26,Jorge Ortiz Mendoza,Mumbai City FC,Midfielder,0,2,457,Spain,33
+216,2025-26,Zothanpuia II,Mumbai City FC,Midfielder,1,1,555,India,30
+217,2025-26,Rehenesh TP,Mumbai City FC,Goalkeeper,0,0,180,India,32
+218,2025-26,Ayush Chhikara,Mumbai City FC,Forward,0,0,138,India,23
+219,2025-26,Franklin Nazareth,Mumbai City FC,Midfielder,0,0,50,India,21
+220,2025-26,Gyamar Nikum,Mumbai City FC,Midfielder,0,0,30,India,20
+221,2025-26,Amandeep,Mumbai City FC,Defender,0,0,10,India,20
+222,2025-26,Sheikh Aadil,Mumbai City FC,Midfielder,0,0,4,India,19
+223,2025-26,Nathan Rodrigues,Mumbai City FC,Defender,0,0,4,India,21
+224,2025-26,Sanjeev Stalin,Mumbai City FC,Midfielder,0,0,4,India,24
+225,2025-26,Andy,NorthEast United,Midfielder,3,0,1141,Spain,35
+226,2025-26,Gurmeet Singh,NorthEast United,Goalkeeper,0,0,1080,India,25
+227,2025-26,Jithin M.S.,NorthEast United,Midfielder,2,2,989,India,27
+228,2025-26,Asheer Akhtar,NorthEast United,Defender,0,1,982,India,30
+229,2025-26,Buanthanglun Samte,NorthEast United,Defender,0,0,892,India,25
+230,2025-26,Macarton Louis Nickson,NorthEast United,Midfielder,1,0,877,India,21
+231,2025-26,Mayakkannan,NorthEast United,Midfielder,0,0,818,India,28
+232,2025-26,Parthib Gogoi,NorthEast United,Midfielder,2,2,787,India,22
+233,2025-26,Jairo Samperio,NorthEast United,Midfielder,3,1,765,Spain,32
+234,2025-26,Redeem Tlang,NorthEast United,Defender,0,0,582,India,30
+235,2025-26,Soraisham Dinesh Singh,NorthEast United,Defender,1,0,543,India,27
+236,2025-26,Mohammed Arshaf,NorthEast United,Midfielder,0,0,503,India,21
+237,2025-26,Míchel Zabaco,NorthEast United,Defender,0,0,451,Spain,36
+238,2025-26,Robin Yadav,NorthEast United,Defender,0,1,468,India,23
+239,2025-26,Bekey Oram,NorthEast United,Defender,0,0,383,India,21
+240,2025-26,Lalrinzuala Lalbiaknia,NorthEast United,Forward,2,2,447,India,24
+241,2025-26,Thoi Singh,NorthEast United,Midfielder,0,1,340,India,21
+242,2025-26,Tondonba Singh,NorthEast United,Defender,0,0,255,India,30
+243,2025-26,Danny Meitei,NorthEast United,Forward,0,0,235,India,17
+244,2025-26,Ankith Padmanabhan,NorthEast United,Forward,0,0,127,India,23
+245,2025-26,Dipesh Chauhan,NorthEast United,Goalkeeper,0,0,90,India,21
+246,2025-26,Lalbiakdika Vanlalvunga,NorthEast United,Forward,1,0,52,India,25
+247,2025-26,Fredy Chawngthansanga,NorthEast United,Forward,0,0,8,India,22
+248,2025-26,Thoiba Singh,Odisha FC,Defender,0,1,1170,India,22
+249,2025-26,K Lalthathanga,Odisha FC,Midfielder,0,3,1160,India,27
+250,2025-26,Vanlalzuidika,Odisha FC,Defender,0,1,1091,India,27
+251,2025-26,Carlos Delgado,Odisha FC,Defender,1,0,1035,Spain,35
+252,2025-26,Rahim Ali,Odisha FC,Forward,3,2,955,India,25
+253,2025-26,Isak Vanlalruatfela,Odisha FC,Midfielder,0,0,919,India,24
+254,2025-26,K Lalrinfela,Odisha FC,Midfielder,1,3,818,India,25
+255,2025-26,Amrinder Singh,Odisha FC,Goalkeeper,0,0,720,India,32
+256,2025-26,Rahul KP,Odisha FC,Midfielder,2,0,619,India,25
+257,2025-26,Subham Bhattacharya,Odisha FC,Defender,1,0,576,India,18
+258,2025-26,Suhair V.P.,Odisha FC,Forward,4,0,667,India,33
+259,2025-26,Rohit Kumar,Odisha FC,Midfielder,0,0,571,India,28
+260,2025-26,Edwin Sydney Vanspaul,Odisha FC,Midfielder,0,1,524,India,32
+261,2025-26,Anuj Kumar,Odisha FC,Goalkeeper,0,0,360,India,27
+262,2025-26,Hitesh Sharma,Odisha FC,Midfielder,0,1,390,India,27
+263,2025-26,Saviour Gama,Odisha FC,Defender,0,0,273,India,28
+264,2025-26,Heikrujam Singh,Odisha FC,Midfielder,0,1,217,India,18
+265,2025-26,Saurabh Bhanwala,Odisha FC,Defender,0,0,140,India,25
+266,2025-26,Leandro Torres,Odisha FC,Defender,0,0,139,India,25
+267,2025-26,Tejas Krishna,Odisha FC,Defender,0,0,123,India,24
+268,2025-26,Aphaoba Singh,Odisha FC,Midfielder,0,0,95,India,21
+269,2025-26,Manas Dubey,Odisha FC,Goalkeeper,0,0,90,India,23
+270,2025-26,Kartik Hantal,Odisha FC,Forward,1,0,117,India,23
+271,2025-26,Jeremy Zohminghlua,Odisha FC,Defender,0,0,68,India,20
+272,2025-26,Narendra Naik,Odisha FC,Midfielder,0,0,27,India,20
+273,2025-26,Raj Sanyasi,Odisha FC,Defender,0,0,5,India,19
+274,2025-26,Ricky John Shabong,Punjab FC,Midfielder,0,0,1164,India,22
+275,2025-26,Dani Ramírez,Punjab FC,Midfielder,4,2,1060,Spain,33
+276,2025-26,Arshdeep Singh,Punjab FC,Goalkeeper,0,0,1080,India,27
+277,2025-26,Bijoy Varghese,Punjab FC,Defender,0,0,1080,India,25
+278,2025-26,Khaiminthang Lhungdim,Punjab FC,Defender,0,1,1054,India,25
+279,2025-26,Nsungusi Jnr Effiong,Punjab FC,Forward,7,2,1016,Nigeria,25
+280,2025-26,Muhammed Uvais,Punjab FC,Defender,0,1,1001,India,27
+281,2025-26,Samir Zeljković,Punjab FC,Midfielder,2,3,975,Bosnia and Herzegovina,27
+282,2025-26,Manglenthang Kipgen,Punjab FC,Midfielder,1,2,786,India,20
+283,2025-26,Bede Amarachi Osuji,Punjab FC,Midfielder,3,2,742,Nigeria,29
+284,2025-26,Pablo Santos,Punjab FC,Defender,0,0,618,Brazil,33
+285,2025-26,Pramveer Ranbir,Punjab FC,Defender,0,0,473,India,18
+286,2025-26,Leon Augustine,Punjab FC,Midfielder,0,1,434,India,26
+287,2025-26,Muhammed Suhail,Punjab FC,Midfielder,0,1,278,India,18
+288,2025-26,Singamayum Shami,Punjab FC,Midfielder,0,0,197,India,18
+289,2025-26,Nongmeikapam Meitei,Punjab FC,Defender,0,0,210,India,31
+290,2025-26,Nikhil Prabhu,Punjab FC,Midfielder,0,0,90,India,24
+291,2025-26,Sagolsem Bikash Singh,Punjab FC,Midfielder,0,0,133,India,24
+292,2025-26,Vinit Rai,Punjab FC,Midfielder,0,0,110,India,27
+293,2025-26,Muheet Shabir,Punjab FC,Goalkeeper,0,0,90,India,23
+294,2025-26,Ninthoinganba Meetei,Punjab FC,Midfielder,0,0,118,India,24
+295,2025-26,Princeton Rebello,Punjab FC,Midfielder,0,0,50,India,26
+296,2025-26,Likmabam Rakesh,Punjab FC,Defender,0,0,34,India,22
+297,2025-26,Ranjeet Singh,Punjab FC,Forward,0,0,9,India,30
+298,2025-26,Augustine Lalrochana,Sporting Delhi,Midfielder,1,1,1166,India,20
+299,2025-26,Manoj Mohammed,Sporting Delhi,Defender,1,0,1125,India,26
+300,2025-26,Abdul-Halik Hudu,Sporting Delhi,Midfielder,0,2,1097,Ghana,25
+301,2025-26,Lamgoulen Hangshing,Sporting Delhi,Midfielder,0,1,1093,India,27
+302,2025-26,Joseph Sunny,Sporting Delhi,Forward,3,2,870,India,21
+303,2025-26,Nora Fernandes,Sporting Delhi,Goalkeeper,0,0,990,India,27
+304,2025-26,Matija Babović,Sporting Delhi,Forward,5,1,892,Serbia,26
+305,2025-26,Rafael Ribeiro,Sporting Delhi,Defender,0,1,900,Brazil,29
+306,2025-26,Ousmane Fané,Sporting Delhi,Midfielder,0,0,807,France,31
+307,2025-26,Mohammed Aimen,Sporting Delhi,Forward,2,2,776,India,22
+308,2025-26,Alex Saji,Sporting Delhi,Defender,0,0,630,India,25
+309,2025-26,Clarence Fernandes,Sporting Delhi,Defender,1,0,449,India,21
+310,2025-26,Sourav,Sporting Delhi,Midfielder,0,0,373,India,24
+311,2025-26,Mohammed Azhar,Sporting Delhi,Midfielder,0,0,349,India,22
+312,2025-26,Devendra Murgaokar,Sporting Delhi,Forward,0,0,371,India,26
+313,2025-26,Ashutosh Mehta,Sporting Delhi,Defender,0,0,188,India,34
+314,2025-26,Vishal Yadav,Sporting Delhi,Goalkeeper,0,0,180,India,23
+315,2025-26,Ramhlunchhunga,Sporting Delhi,Forward,0,0,157,India,24
+316,2025-26,Julio Rivas,Sporting Delhi,Forward,0,0,118,Paraguay,26
+317,2025-26,Ayush Adhikari,Sporting Delhi,Midfielder,0,0,107,India,25
+318,2025-26,Ebenezer Amoh,Sporting Delhi,Midfielder,0,0,74,Ghana,21
+319,2025-26,Sanatomba Singh,Sporting Delhi,Defender,0,0,80,India,19
+320,2025-26,Alan Saji,Sporting Delhi,Forward,0,0,45,India,19
+321,2025-26,Isaac Vanmalsawma,Sporting Delhi,Midfielder,0,0,30,India,28
+322,2025-26,Akshat Mehra,Sporting Delhi,Defender,0,0,1,India,19
+323,2025-26,Kharon Subba,Sporting Delhi,Midfielder,0,0,1,India,19
+324,2026-27,Gurpreet Singh Sandhu,Bengaluru FC,Goalkeeper,0,0,1170,India,33
+325,2026-27,Konsham Singh,Bengaluru FC,Defender,0,0,1125,India,28
+326,2026-27,Brían Sánchez,Bengaluru FC,Midfielder,4,0,1043,Argentina,32
+327,2026-27,Ryan Williams,Bengaluru FC,Forward,4,0,1029,India,31
+328,2026-27,Roshan Singh,Bengaluru FC,Defender,0,0,998,India,26
+329,2026-27,Rahul Bheke,Bengaluru FC,Defender,0,0,990,India,34
+330,2026-27,Lalremtluanga Fanai,Bengaluru FC,Midfielder,0,4,871,India,20
+331,2026-27,Nikhil Poojari,Bengaluru FC,Defender,0,2,859,India,29
+332,2026-27,Sirojiddin Quziyev,Bengaluru FC,Midfielder,0,1,848,Uzbekistan,28
+333,2026-27,Ashique Kuruniyan,Bengaluru FC,Forward,3,1,796,India,28
+334,2026-27,Suresh Singh,Bengaluru FC,Midfielder,1,0,728,India,24
+335,2026-27,Sunil Chhetri,Bengaluru FC,Forward,2,0,678,India,40
+336,2026-27,Siva Sakthi,Bengaluru FC,Forward,1,0,331,India,24
+337,2026-27,Ricky Meetei,Bengaluru FC,Defender,0,0,355,India,18
+338,2026-27,Namgyal Bhutia,Bengaluru FC,Midfielder,1,0,223,India,25
+339,2026-27,Bungson Singh,Bengaluru FC,Defender,0,0,180,India,18
+340,2026-27,Soham Varshneya,Bengaluru FC,Forward,0,1,244,India,20
+341,2026-27,Chingangbam Shivaldo,Bengaluru FC,Defender,0,0,89,India,21
+342,2026-27,Vinith Venkatesh,Bengaluru FC,Midfielder,0,0,93,India,20
+343,2026-27,Monirul Molla,Bengaluru FC,Forward,0,0,72,India,20
+344,2026-27,Rishi Singh,Bengaluru FC,Midfielder,0,0,42,India,24
+345,2026-27,Kelvin Singh,Bengaluru FC,Forward,0,0,25,India,19
+346,2026-27,Serto Kom,Bengaluru FC,Forward,1,0,24,India,21
+347,2026-27,Mohammad Nawaz,Chennaiyin FC,Goalkeeper,0,0,1112,India,25
+348,2026-27,Alberto Noguera,Chennaiyin FC,Midfielder,0,3,1068,Spain,35
+349,2026-27,Pritam Kotal,Chennaiyin FC,Defender,0,0,1041,India,31
+350,2026-27,Irfan Yadwad,Chennaiyin FC,Midfielder,2,0,985,India,24
+351,2026-27,Laldinliana Renthlei,Chennaiyin FC,Defender,1,1,954,India,26
+352,2026-27,Mandar Rao Dessai,Chennaiyin FC,Defender,0,1,952,India,33
+353,2026-27,Mohammed Ali Bemammer,Chennaiyin FC,Midfielder,0,0,810,Morocco,35
+354,2026-27,Lalrinliana Hnamte,Chennaiyin FC,Midfielder,0,0,800,India,22
+355,2026-27,Farukh Choudhary,Chennaiyin FC,Midfielder,1,1,702,India,28
+356,2026-27,Daniel Chima Chukwu,Chennaiyin FC,Forward,2,0,638,Nigeria,34
+357,2026-27,Eduardo Kau,Chennaiyin FC,Defender,0,0,604,Brazil,26
+358,2026-27,Imran Khan,Chennaiyin FC,Midfielder,1,0,500,India,30
+359,2026-27,Elson José Dias Júnior,Chennaiyin FC,Defender,1,0,441,Brazil,34
+360,2026-27,Maheson Singh,Chennaiyin FC,Midfielder,0,0,454,India,20
+361,2026-27,Iñigo Martín,Chennaiyin FC,Forward,0,1,437,Spain,26
+362,2026-27,Laldinpuia PC,Chennaiyin FC,Defender,0,0,437,India,28
+363,2026-27,Ankit Mukherjee,Chennaiyin FC,Defender,0,0,155,India,29
+364,2026-27,Klusner Pereira,Chennaiyin FC,Defender,0,0,160,India,27
+365,2026-27,Vivek S,Chennaiyin FC,Midfielder,0,0,120,India,20
+366,2026-27,Vignesh Dakshina Murthy,Chennaiyin FC,Defender,0,0,101,India,27
+367,2026-27,Jitendra Singh,Chennaiyin FC,Midfielder,0,0,90,India,24
+368,2026-27,Prakadeswaran S,Chennaiyin FC,Midfielder,1,0,155,India,19
+369,2026-27,Gurkirat Singh,Chennaiyin FC,Defender,0,0,61,India,22
+370,2026-27,Samik Mitra,Chennaiyin FC,Goalkeeper,0,0,58,India,24
+371,2026-27,Jiteshwor Singh,Chennaiyin FC,Midfielder,0,0,35,India,23
+372,2026-27,Prabhsukhan Singh,East Bengal FC,Goalkeeper,0,0,1170,India,24
+373,2026-27,Bipin Singh,East Bengal FC,Midfielder,2,3,1081,India,30
+374,2026-27,Jeakson Singh,East Bengal FC,Defender,0,0,1101,India,24
+375,2026-27,Anwar Ali,East Bengal FC,Defender,3,1,979,India,24
+376,2026-27,Mohammed Rashid,East Bengal FC,Midfielder,1,1,971,Palestine,30
+377,2026-27,Miguel Figueira,East Bengal FC,Forward,2,4,955,Brazil,25
+378,2026-27,Youssef Ezzejjari,East Bengal FC,Forward,11,0,837,Spain,32
+379,2026-27,Vishnu PV,East Bengal FC,Midfielder,1,3,832,India,23
+380,2026-27,Edmund Lalrindika,East Bengal FC,Midfielder,4,0,608,India,26
+381,2026-27,Mohamad Rakip,East Bengal FC,Defender,0,0,776,India,25
+382,2026-27,Kevin Sibille,East Bengal FC,Defender,0,1,630,Argentina,26
+383,2026-27,Saúl Crespo,East Bengal FC,Midfielder,2,1,514,Spain,29
+384,2026-27,Jay Gupta,East Bengal FC,Defender,0,1,551,India,23
+385,2026-27,Lalchungnunga,East Bengal FC,Defender,0,0,421,India,24
+386,2026-27,Anton Søjberg,East Bengal FC,Forward,1,0,353,Denmark,24
+387,2026-27,Nanda Kumar,East Bengal FC,Midfielder,3,0,372,India,29
+388,2026-27,Souvik Chakrabarti,East Bengal FC,Midfielder,0,1,355,India,38
+389,2026-27,Mahesh Singh,East Bengal FC,Midfielder,0,1,116,India,26
+390,2026-27,Jerry Mawihmingthanga,East Bengal FC,Forward,0,0,70,India,28
+391,2026-27,David Lalhlansanga,East Bengal FC,Forward,0,0,108,India,23
+392,2026-27,Martand Raina,East Bengal FC,Defender,0,0,2,India,24
+393,2026-27,Sandesh Jhingan,FC Goa,Defender,1,0,1170,India,32
+394,2026-27,Pol Moreno,FC Goa,Defender,2,0,1170,Spain,31
+395,2026-27,Aakash Sangwan,FC Goa,Defender,0,2,1159,India,29
+396,2026-27,Udanta Singh,FC Goa,Midfielder,0,0,1071,India,29
+397,2026-27,Dejan Dražić,FC Goa,Midfielder,6,3,1004,Serbia,29
+398,2026-27,Ayush Chhetri,FC Goa,Midfielder,0,1,970,India,22
+399,2026-27,Boris Singh,FC Goa,Defender,0,0,957,India,25
+400,2026-27,Hrithik Tiwari,FC Goa,Goalkeeper,0,0,900,India,23
+401,2026-27,Brison Fernandes,FC Goa,Midfielder,1,2,885,India,24
+402,2026-27,Muhammed Nemil,FC Goa,Forward,2,1,650,India,23
+403,2026-27,Sahil Tavora,FC Goa,Midfielder,1,0,611,India,29
+404,2026-27,Raynier Fernandes,FC Goa,Midfielder,0,1,490,India,29
+405,2026-27,Yasir Mohammad,FC Goa,Midfielder,1,0,322,India,25
+406,2026-27,Abdul Rabeeh A K,FC Goa,Midfielder,0,0,605,India,24
+407,2026-27,Bob Jackson,FC Goa,Goalkeeper,0,0,270,India,20
+408,2026-27,Ishan Pandita,FC Goa,Forward,0,0,201,India,27
+409,2026-27,Harsh Shailesh Patre,FC Goa,Midfielder,0,0,118,India,22
+410,2026-27,Ronney Willson,FC Goa,Defender,1,0,90,India,22
+411,2026-27,Prachit Vishwas,FC Goa,Midfielder,0,0,47,India,19
+412,2026-27,Daniel Lalhlimpuia,FC Goa,Forward,0,0,167,India,27
+413,2026-27,Jerry Lalrinzuala,FC Goa,Defender,0,0,10,India,27
+414,2026-27,Nim Tamang,FC Goa,Defender,0,0,3,India,29
+415,2026-27,Sergio Llamas,Inter Kashi,Midfielder,1,0,1170,Spain,32
+416,2026-27,Alfred Planas,Inter Kashi,Forward,5,1,1118,Spain,29
+417,2026-27,Bilel Saidani,Inter Kashi,Defender,0,1,1099,India,32
+418,2026-27,Rohit Danu,Inter Kashi,Midfielder,1,1,944,India,23
+419,2026-27,Haobam Tomba Singh,Inter Kashi,Midfielder,0,1,955,India,22
+420,2026-27,Wayne Vaz,Inter Kashi,Defender,0,0,750,India,26
+421,2026-27,Nishchal Chandan,Inter Kashi,Defender,0,0,699,India,26
+422,2026-27,Nishu Kumar,Inter Kashi,Defender,0,0,750,India,27
+423,2026-27,Narender Gahlot,Inter Kashi,Defender,0,0,745,India,24
+424,2026-27,Sumeet Passi,Inter Kashi,Midfielder,0,1,631,India,30
+425,2026-27,Lluis Tarrés Campos,Inter Kashi,Goalkeeper,0,0,619,Spain,24
+426,2026-27,Nauris Petkevičius,Inter Kashi,Forward,1,1,586,Lithuania,25
+427,2026-27,Subham Das,Inter Kashi,Goalkeeper,0,0,548,India,26
+428,2026-27,Mohammad Asif Khan,Inter Kashi,Midfielder,2,0,490,India,24
+429,2026-27,David Humanes,Inter Kashi,Defender,0,1,406,Spain,28
+430,2026-27,Prasanth Karuthadathkuni,Inter Kashi,Midfielder,1,0,499,India,28
+431,2026-27,Prabir Das,Inter Kashi,Defender,0,0,238,India,31
+432,2026-27,Ashish Jha,Inter Kashi,Forward,0,1,243,India,26
+433,2026-27,Aritra Das,Inter Kashi,Defender,0,0,104,India,22
+434,2026-27,Seiminlen Doungel,Inter Kashi,Forward,0,0,104,India,31
+435,2026-27,Jayesh Rane,Inter Kashi,Forward,0,0,95,India,33
+436,2026-27,Karthik Panicker,Inter Kashi,Midfielder,0,0,34,India,22
+437,2026-27,Ashray Bardwaj,Inter Kashi,Defender,0,0,2,India,24
+438,2026-27,Nikhil Barla,Jamshedpur FC,Defender,0,2,1170,India,21
+439,2026-27,Albino Gomes,Jamshedpur FC,Goalkeeper,0,0,1170,India,31
+440,2026-27,Raphaël Messi Bouli,Jamshedpur FC,Forward,2,1,1159,Cameroon,33
+441,2026-27,Mohammed Sanan,Jamshedpur FC,Midfielder,2,0,1104,India,21
+442,2026-27,Pratik Chowdhary,Jamshedpur FC,Defender,0,0,1097,India,35
+443,2026-27,Nikola Stojanović,Jamshedpur FC,Midfielder,2,2,961,Serbia,30
+444,2026-27,Stephen Eze,Jamshedpur FC,Defender,2,0,930,Nigeria,31
+445,2026-27,Zothanpuia Mark,Jamshedpur FC,Defender,0,0,750,India,23
+446,2026-27,Madih Talal,Jamshedpur FC,Midfielder,2,3,737,France,27
+447,2026-27,Pronay Halder,Jamshedpur FC,Midfielder,0,1,612,India,32
+448,2026-27,Lalhriatpuia Chawngthu,Jamshedpur FC,Midfielder,0,0,627,India,20
+449,2026-27,Lazar Ćirković,Jamshedpur FC,Midfielder,0,0,437,Serbia,32
+450,2026-27,Rosenberg Gabriel,Jamshedpur FC,Midfielder,0,2,420,India,26
+451,2026-27,Sarthak Golui,Jamshedpur FC,Defender,1,0,420,India,27
+452,2026-27,Vincy Barretto,Jamshedpur FC,Midfielder,1,0,310,India,25
+453,2026-27,Rei Tachikawa,Jamshedpur FC,Midfielder,2,0,446,Japan,27
+454,2026-27,Ritwik Das,Jamshedpur FC,Midfielder,1,1,346,India,28
+455,2026-27,Manvir Singh,Jamshedpur FC,Midfielder,0,0,95,India,24
+456,2026-27,Arsh Anwer,Kerala Blasters,Goalkeeper,0,0,1080,India,23
+457,2026-27,Kévin Yoke,Kerala Blasters,Midfielder,1,2,1020,France,29
+458,2026-27,Vibin Mohanan,Kerala Blasters,Midfielder,1,1,830,India,22
+459,2026-27,Víctor Bertomeu,Kerala Blasters,Forward,4,0,810,Spain,32
+460,2026-27,Fallou Ndiaye,Kerala Blasters,Defender,2,0,810,Senegal,23
+461,2026-27,Danish Farooq,Kerala Blasters,Midfielder,0,0,711,India,29
+462,2026-27,Muhammed Saheef,Kerala Blasters,Defender,0,0,676,India,22
+463,2026-27,Aibanbha Dohling,Kerala Blasters,Defender,0,0,634,India,29
+464,2026-27,Bikash Yumnam,Kerala Blasters,Defender,0,0,621,India,21
+465,2026-27,Nihal Sudeesh,Kerala Blasters,Midfielder,1,0,541,India,24
+466,2026-27,Hormipam Ruivah,Kerala Blasters,Defender,0,0,600,India,24
+467,2026-27,Freddy Lallawmawma,Kerala Blasters,Midfielder,0,0,549,India,23
+468,2026-27,Naocha Singh,Kerala Blasters,Defender,0,0,520,India,25
+469,2026-27,Ebindas Y,Kerala Blasters,Midfielder,0,5,496,India,20
+470,2026-27,Muhammad Ajsal,Kerala Blasters,Forward,1,0,433,India,22
+471,2026-27,Sandeep Singh,Kerala Blasters,Defender,0,0,379,India,30
+472,2026-27,Matías Hernández,Kerala Blasters,Defender,1,0,361,Spain,27
+473,2026-27,Franchu Feuillassier,Kerala Blasters,Forward,2,3,360,Argentina,27
+474,2026-27,Korou Singh,Kerala Blasters,Forward,0,0,270,India,18
+475,2026-27,Oumar Bah,Kerala Blasters,Defender,0,0,221,Spain,30
+476,2026-27,Rowllin Borges,Kerala Blasters,Midfielder,0,0,140,India,33
+477,2026-27,Karim Benarif,Kerala Blasters,Midfielder,0,1,130,Morocco,32
+478,2026-27,Marlon Roos Trujillo,Kerala Blasters,Midfielder,0,0,276,Germany,21
+479,2026-27,Jai Quitongo,Kerala Blasters,Forward,0,1,203,Scotland,27
+480,2026-27,Sachin Suresh,Kerala Blasters,Goalkeeper,0,0,90,India,24
+481,2026-27,Sreekuttan MS,Kerala Blasters,Forward,1,0,102,India,20
+482,2026-27,Dinesh Meitei,Mohammedan SC,Defender,0,0,1138,India,20
+483,2026-27,Mahitosh Roy,Mohammedan SC,Midfielder,2,0,1084,India,26
+484,2026-27,Amarjit Singh,Mohammedan SC,Midfielder,0,0,1078,India,24
+485,2026-27,Sajad Hussain Parray,Mohammedan SC,Defender,0,0,959,India,22
+486,2026-27,Adison Singh,Mohammedan SC,Forward,2,0,866,India,21
+487,2026-27,Hira Mondal,Mohammedan SC,Defender,1,2,860,India,28
+488,2026-27,Padam Chettri,Mohammedan SC,Goalkeeper,0,0,810,India,28
+489,2026-27,Lalthankima,Mohammedan SC,Midfielder,1,0,755,India,19
+490,2026-27,Gaurav Bora,Mohammedan SC,Defender,0,0,720,India,27
+491,2026-27,Lalngaihsaka,Mohammedan SC,Forward,0,2,738,India,18
+492,2026-27,Makan Chote,Mohammedan SC,Midfielder,0,1,650,India,25
+493,2026-27,Lalremsanga Fanai,Mohammedan SC,Midfielder,1,0,436,India,23
+494,2026-27,Juwel Mazumder,Mohammedan SC,Defender,0,0,508,India,26
+495,2026-27,Israfil Dewan,Mohammedan SC,Forward,0,0,313,India,24
+496,2026-27,Joseph Lalmuanawma,Mohammedan SC,Defender,0,0,310,India,20
+497,2026-27,Tangva Ragui,Mohammedan SC,Midfielder,0,0,263,India,21
+498,2026-27,Subhajit Bhattacharjee,Mohammedan SC,Goalkeeper,0,0,270,India,23
+499,2026-27,Yash Chickro,Mohammedan SC,Midfielder,0,0,240,India,20
+500,2026-27,Zodingliana Ralte,Mohammedan SC,Defender,0,0,166,India,30
+501,2026-27,Fardin Molla,Mohammedan SC,Forward,0,0,322,India,23
+502,2026-27,Rochharzela,Mohammedan SC,Midfielder,0,0,162,India,27
+503,2026-27,Nikhil Deka,Mohammedan SC,Goalkeeper,0,0,90,India,22
+504,2026-27,Maharabam Maxion,Mohammedan SC,Forward,0,0,39,India,21
+505,2026-27,Jeremy Laldinpuia,Mohammedan SC,Midfielder,0,0,35,India,25
+506,2026-27,Vishal Kaith,Mohun Bagan Super Giants,Goalkeeper,0,0,1170,India,29
+507,2026-27,Abhishek Singh,Mohun Bagan Super Giants,Defender,0,1,1099,India,20
+508,2026-27,Jamie Maclaren,Mohun Bagan Super Giants,Forward,10,0,1086,Australia,32
+509,2026-27,Anirudh Thapa,Mohun Bagan Super Giants,Midfielder,0,2,968,India,27
+510,2026-27,Liston Colaco,Mohun Bagan Super Giants,Midfielder,1,4,1043,India,26
+511,2026-27,Subashish Bose,Mohun Bagan Super Giants,Defender,0,3,927,India,29
+512,2026-27,Alberto,Mohun Bagan Super Giants,Defender,1,0,815,Spain,32
+513,2026-27,Lalengmawia Apuia,Mohun Bagan Super Giants,Midfielder,0,0,754,India,24
+514,2026-27,Tom Aldred,Mohun Bagan Super Giants,Defender,1,0,768,Scotland,34
+515,2026-27,Robinho,Mohun Bagan Super Giants,Midfielder,3,1,561,Brazil,30
+516,2026-27,Dimitri Petratos,Mohun Bagan Super Giants,Midfielder,2,3,752,Australia,32
+517,2026-27,Manvir Singh,Mohun Bagan Super Giants,Midfielder,2,1,679,India,29
+518,2026-27,Mehtab Singh,Mohun Bagan Super Giants,Defender,0,0,664,India,27
+519,2026-27,Jason Cummings,Mohun Bagan Super Giants,Midfielder,2,0,439,Australia,29
+520,2026-27,Sahal Abdul Samad,Mohun Bagan Super Giants,Midfielder,1,1,481,India,28
+521,2026-27,Deepak Tangri,Mohun Bagan Super Giants,Defender,0,0,386,India,26
+522,2026-27,Amey Ranawade,Mohun Bagan Super Giants,Defender,0,0,248,India,27
+523,2026-27,Kiyan Nassiri,Mohun Bagan Super Giants,Forward,0,0,26,India,24
+524,2026-27,Abhishek Dhananjay,Mohun Bagan Super Giants,Midfielder,0,0,4,India,24
+525,2026-27,Akash Mishra,Mumbai City FC,Defender,0,2,1170,India,23
+526,2026-27,Hmingthanmawia Ralte,Mumbai City FC,Defender,1,0,1169,India,25
+527,2026-27,Lallianzuala Chhangte,Mumbai City FC,Midfielder,4,0,1166,India,27
+528,2026-27,Nuno Reis,Mumbai City FC,Defender,0,0,1146,Portugal,34
+529,2026-27,Joni Kauko,Mumbai City FC,Midfielder,0,1,1070,Finland,35
+530,2026-27,Phurba Lachenpa,Mumbai City FC,Goalkeeper,0,0,990,India,27
+531,2026-27,Brandon Fernandes,Mumbai City FC,Midfielder,3,1,884,India,30
+532,2026-27,Lalnuntluanga,Mumbai City FC,Midfielder,0,0,701,India,25
+533,2026-27,Noufal PN,Mumbai City FC,Midfielder,3,2,718,India,24
+534,2026-27,Bijay Chhetri,Mumbai City FC,Defender,0,1,727,India,24
+535,2026-27,Jorge Pereyra Díaz,Mumbai City FC,Forward,1,0,537,Argentina,34
+536,2026-27,Vikram Singh,Mumbai City FC,Midfielder,1,1,657,India,23
+537,2026-27,Sahil Panwar,Mumbai City FC,Defender,1,0,502,India,25
+538,2026-27,Jorge Ortiz Mendoza,Mumbai City FC,Midfielder,0,2,457,Spain,33
+539,2026-27,Zothanpuia II,Mumbai City FC,Midfielder,1,1,555,India,30
+540,2026-27,Rehenesh TP,Mumbai City FC,Goalkeeper,0,0,180,India,32
+541,2026-27,Ayush Chhikara,Mumbai City FC,Forward,0,0,138,India,23
+542,2026-27,Franklin Nazareth,Mumbai City FC,Midfielder,0,0,50,India,21
+543,2026-27,Gyamar Nikum,Mumbai City FC,Midfielder,0,0,30,India,20
+544,2026-27,Amandeep,Mumbai City FC,Defender,0,0,10,India,20
+545,2026-27,Sheikh Aadil,Mumbai City FC,Midfielder,0,0,4,India,19
+546,2026-27,Nathan Rodrigues,Mumbai City FC,Defender,0,0,4,India,21
+547,2026-27,Sanjeev Stalin,Mumbai City FC,Midfielder,0,0,4,India,24
+548,2026-27,Andy,NorthEast United,Midfielder,3,0,1141,Spain,35
+549,2026-27,Gurmeet Singh,NorthEast United,Goalkeeper,0,0,1080,India,25
+550,2026-27,Jithin M.S.,NorthEast United,Midfielder,2,2,989,India,27
+551,2026-27,Asheer Akhtar,NorthEast United,Defender,0,1,982,India,30
+552,2026-27,Buanthanglun Samte,NorthEast United,Defender,0,0,892,India,25
+553,2026-27,Macarton Louis Nickson,NorthEast United,Midfielder,1,0,877,India,21
+554,2026-27,Mayakkannan,NorthEast United,Midfielder,0,0,818,India,28
+555,2026-27,Parthib Gogoi,NorthEast United,Midfielder,2,2,787,India,22
+556,2026-27,Jairo Samperio,NorthEast United,Midfielder,3,1,765,Spain,32
+557,2026-27,Redeem Tlang,NorthEast United,Defender,0,0,582,India,30
+558,2026-27,Soraisham Dinesh Singh,NorthEast United,Defender,1,0,543,India,27
+559,2026-27,Mohammed Arshaf,NorthEast United,Midfielder,0,0,503,India,21
+560,2026-27,Míchel Zabaco,NorthEast United,Defender,0,0,451,Spain,36
+561,2026-27,Robin Yadav,NorthEast United,Defender,0,1,468,India,23
+562,2026-27,Bekey Oram,NorthEast United,Defender,0,0,383,India,21
+563,2026-27,Lalrinzuala Lalbiaknia,NorthEast United,Forward,2,2,447,India,24
+564,2026-27,Thoi Singh,NorthEast United,Midfielder,0,1,340,India,21
+565,2026-27,Tondonba Singh,NorthEast United,Defender,0,0,255,India,30
+566,2026-27,Danny Meitei,NorthEast United,Forward,0,0,235,India,17
+567,2026-27,Ankith Padmanabhan,NorthEast United,Forward,0,0,127,India,23
+568,2026-27,Dipesh Chauhan,NorthEast United,Goalkeeper,0,0,90,India,21
+569,2026-27,Lalbiakdika Vanlalvunga,NorthEast United,Forward,1,0,52,India,25
+570,2026-27,Fredy Chawngthansanga,NorthEast United,Forward,0,0,8,India,22
+571,2026-27,Thoiba Singh,Odisha FC,Defender,0,1,1170,India,22
+572,2026-27,K Lalthathanga,Odisha FC,Midfielder,0,3,1160,India,27
+573,2026-27,Vanlalzuidika,Odisha FC,Defender,0,1,1091,India,27
+574,2026-27,Carlos Delgado,Odisha FC,Defender,1,0,1035,Spain,35
+575,2026-27,Rahim Ali,Odisha FC,Forward,3,2,955,India,25
+576,2026-27,Isak Vanlalruatfela,Odisha FC,Midfielder,0,0,919,India,24
+577,2026-27,K Lalrinfela,Odisha FC,Midfielder,1,3,818,India,25
+578,2026-27,Amrinder Singh,Odisha FC,Goalkeeper,0,0,720,India,32
+579,2026-27,Rahul KP,Odisha FC,Midfielder,2,0,619,India,25
+580,2026-27,Subham Bhattacharya,Odisha FC,Defender,1,0,576,India,18
+581,2026-27,Suhair V.P.,Odisha FC,Forward,4,0,667,India,33
+582,2026-27,Rohit Kumar,Odisha FC,Midfielder,0,0,571,India,28
+583,2026-27,Edwin Sydney Vanspaul,Odisha FC,Midfielder,0,1,524,India,32
+584,2026-27,Anuj Kumar,Odisha FC,Goalkeeper,0,0,360,India,27
+585,2026-27,Hitesh Sharma,Odisha FC,Midfielder,0,1,390,India,27
+586,2026-27,Saviour Gama,Odisha FC,Defender,0,0,273,India,28
+587,2026-27,Heikrujam Singh,Odisha FC,Midfielder,0,1,217,India,18
+588,2026-27,Saurabh Bhanwala,Odisha FC,Defender,0,0,140,India,25
+589,2026-27,Leandro Torres,Odisha FC,Defender,0,0,139,India,25
+590,2026-27,Tejas Krishna,Odisha FC,Defender,0,0,123,India,24
+591,2026-27,Aphaoba Singh,Odisha FC,Midfielder,0,0,95,India,21
+592,2026-27,Manas Dubey,Odisha FC,Goalkeeper,0,0,90,India,23
+593,2026-27,Kartik Hantal,Odisha FC,Forward,1,0,117,India,23
+594,2026-27,Jeremy Zohminghlua,Odisha FC,Defender,0,0,68,India,20
+595,2026-27,Narendra Naik,Odisha FC,Midfielder,0,0,27,India,20
+596,2026-27,Raj Sanyasi,Odisha FC,Defender,0,0,5,India,19
+597,2026-27,Ricky John Shabong,Punjab FC,Midfielder,0,0,1164,India,22
+598,2026-27,Dani Ramírez,Punjab FC,Midfielder,4,2,1060,Spain,33
+599,2026-27,Arshdeep Singh,Punjab FC,Goalkeeper,0,0,1080,India,27
+600,2026-27,Bijoy Varghese,Punjab FC,Defender,0,0,1080,India,25
+601,2026-27,Khaiminthang Lhungdim,Punjab FC,Defender,0,1,1054,India,25
+602,2026-27,Nsungusi Jnr Effiong,Punjab FC,Forward,7,2,1016,Nigeria,25
+603,2026-27,Muhammed Uvais,Punjab FC,Defender,0,1,1001,India,27
+604,2026-27,Samir Zeljković,Punjab FC,Midfielder,2,3,975,Bosnia and Herzegovina,27
+605,2026-27,Manglenthang Kipgen,Punjab FC,Midfielder,1,2,786,India,20
+606,2026-27,Bede Amarachi Osuji,Punjab FC,Midfielder,3,2,742,Nigeria,29
+607,2026-27,Pablo Santos,Punjab FC,Defender,0,0,618,Brazil,33
+608,2026-27,Pramveer Ranbir,Punjab FC,Defender,0,0,473,India,18
+609,2026-27,Leon Augustine,Punjab FC,Midfielder,0,1,434,India,26
+610,2026-27,Muhammed Suhail,Punjab FC,Midfielder,0,1,278,India,18
+611,2026-27,Singamayum Shami,Punjab FC,Midfielder,0,0,197,India,18
+612,2026-27,Nongmeikapam Meitei,Punjab FC,Defender,0,0,210,India,31
+613,2026-27,Nikhil Prabhu,Punjab FC,Midfielder,0,0,90,India,24
+614,2026-27,Sagolsem Bikash Singh,Punjab FC,Midfielder,0,0,133,India,24
+615,2026-27,Vinit Rai,Punjab FC,Midfielder,0,0,110,India,27
+616,2026-27,Muheet Shabir,Punjab FC,Goalkeeper,0,0,90,India,23
+617,2026-27,Ninthoinganba Meetei,Punjab FC,Midfielder,0,0,118,India,24
+618,2026-27,Princeton Rebello,Punjab FC,Midfielder,0,0,50,India,26
+619,2026-27,Likmabam Rakesh,Punjab FC,Defender,0,0,34,India,22
+620,2026-27,Ranjeet Singh,Punjab FC,Forward,0,0,9,India,30
+621,2026-27,Augustine Lalrochana,Sporting Delhi,Midfielder,1,1,1166,India,20
+622,2026-27,Manoj Mohammed,Sporting Delhi,Defender,1,0,1125,India,26
+623,2026-27,Abdul-Halik Hudu,Sporting Delhi,Midfielder,0,2,1097,Ghana,25
+624,2026-27,Lamgoulen Hangshing,Sporting Delhi,Midfielder,0,1,1093,India,27
+625,2026-27,Joseph Sunny,Sporting Delhi,Forward,3,2,870,India,21
+626,2026-27,Nora Fernandes,Sporting Delhi,Goalkeeper,0,0,990,India,27
+627,2026-27,Matija Babović,Sporting Delhi,Forward,5,1,892,Serbia,26
+628,2026-27,Rafael Ribeiro,Sporting Delhi,Defender,0,1,900,Brazil,29
+629,2026-27,Ousmane Fané,Sporting Delhi,Midfielder,0,0,807,France,31
+630,2026-27,Mohammed Aimen,Sporting Delhi,Forward,2,2,776,India,22
+631,2026-27,Alex Saji,Sporting Delhi,Defender,0,0,630,India,25
+632,2026-27,Clarence Fernandes,Sporting Delhi,Defender,1,0,449,India,21
+633,2026-27,Sourav,Sporting Delhi,Midfielder,0,0,373,India,24
+634,2026-27,Mohammed Azhar,Sporting Delhi,Midfielder,0,0,349,India,22
+635,2026-27,Devendra Murgaokar,Sporting Delhi,Forward,0,0,371,India,26
+636,2026-27,Ashutosh Mehta,Sporting Delhi,Defender,0,0,188,India,34
+637,2026-27,Vishal Yadav,Sporting Delhi,Goalkeeper,0,0,180,India,23
+638,2026-27,Ramhlunchhunga,Sporting Delhi,Forward,0,0,157,India,24
+639,2026-27,Julio Rivas,Sporting Delhi,Forward,0,0,118,Paraguay,26
+640,2026-27,Ayush Adhikari,Sporting Delhi,Midfielder,0,0,107,India,25
+641,2026-27,Ebenezer Amoh,Sporting Delhi,Midfielder,0,0,74,Ghana,21
+642,2026-27,Sanatomba Singh,Sporting Delhi,Defender,0,0,80,India,19
+643,2026-27,Alan Saji,Sporting Delhi,Forward,0,0,45,India,19
+644,2026-27,Isaac Vanmalsawma,Sporting Delhi,Midfielder,0,0,30,India,28
+645,2026-27,Akshat Mehra,Sporting Delhi,Defender,0,0,1,India,19
+646,2026-27,Kharon Subba,Sporting Delhi,Midfielder,0,0,1,India,19

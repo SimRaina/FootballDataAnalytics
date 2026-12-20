@@ -1,7 +1,7 @@
 # AGENTS.md - ISL Dashboard Development Guide
 
 ## Project Overview
-**ISL Dashboard** is a Streamlit-based web application for the Indian Super League (ISL) 2025-26 season. It provides comprehensive league analytics, team information, player statistics, and match tracking.
+**ISL Dashboard** is a Streamlit-based web application for the Indian Super League (ISL) 2026-27 season. It provides comprehensive league analytics, team information, player statistics, and match tracking.
 
 **Architecture**: Single-page Streamlit app (`app.py`) + multi-page structure in `pages/` + shared utilities in `utils/`
 
@@ -24,7 +24,7 @@
 - **Used By**: Multiple pages (Teams, Standings, Analytics) - avoid duplicating logic
 
 ### 3. Season Filtering
-- **Current Season**: Always "2025-26" (set in `utils/loader.py` - `get_current_season()`)
+- **Current Season**: Set by `current_league.default_season` in `config/league_config.json` (for example, `"2026-27"`), read through `get_current_season()`
 - **Pattern**: All pages filter matches by season before analysis
 - **Example**: `season_matches = matches[matches["season"] == current_season]`
 
@@ -62,7 +62,7 @@ st.title("🏟️ Teams")
 
 ### Adding/Updating Player Stats
 1. Update `data/players.csv` - ensure columns: player_id, name, team, position, goals, assists, minutes, nationality, age
-2. Stats are season-specific (currently 2025-26)
+2. Stats are season-specific; keep a `season` column in `players.csv` for the season that each player row represents
 3. Efficiency metrics: Goals/Assists per 90 minutes (calculated as `stats * 90 / minutes`)
 4. Filter by `minutes >= 500` for reliability
 
@@ -118,7 +118,7 @@ st.write(f"**Stadium:** {team_info.get('stadium', 'N/A')}")
 | `KeyError: 'total_goals'` | Column doesn't exist in CSV | Check CSV has column; use `.get()` for optional fields |
 | Missing team logo | Path in CSV doesn't match file | Verify `logo_path` is relative and file exists |
 | Standings incorrect | Upcoming matches included | Filter by `match_status == "completed"` |
-| Season data empty | Season name mismatch | Ensure season value matches CSV exactly (e.g., "2025-26") |
+| Season data empty | Season name mismatch | Ensure season value matches CSV exactly (e.g., "2026-27") |
 
 ## File Organization Best Practices
 - Keep utilities in `utils/` (reuse across pages)

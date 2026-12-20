@@ -8,7 +8,7 @@ from reportlab.lib.units import inch
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER, TA_LEFT, TA_RIGHT
-from utils.loader import load_data, get_current_season, get_available_seasons
+from utils.loader import load_data, get_current_season, get_available_seasons, get_players_for_season
 
 st.set_page_config(page_title="Player Scouting", layout="wide")
 
@@ -96,7 +96,7 @@ COMPETENCIES = {
 }
 
 # Get available seasons
-available_seasons = get_available_seasons(matches)
+available_seasons = get_available_seasons(matches, seasons)
 
 st.markdown("---")
 
@@ -106,6 +106,11 @@ selected_season = st.selectbox(
     available_seasons,
     index=available_seasons.index(current_season) if current_season in available_seasons else 0
 )
+
+players = get_players_for_season(players, selected_season)
+if len(players) == 0:
+    st.warning(f"No player data has been added for {selected_season} yet.")
+    st.stop()
 
 st.markdown("---")
 

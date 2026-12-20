@@ -3,8 +3,8 @@
   "leagues": {
     "ISL": {
       "league_name": "ISL",
-      "season": "2025-26",
-      "default_season": "2025-26",
+      "season": "2026-27",
+      "default_season": "2026-27",
       "data_dir": "data/isl",
       "metadata": {
         "display_name": "Indian Super League",
@@ -12,7 +12,17 @@
         "emoji": "⚽",
         "subtitle": "Your complete platform for Indian Super League data analysis, team evaluation, and professional scouting.",
         "accent_color": "#228B22",
-        "accent_color_light": "rgba(34, 139, 34, 0.2)"
+        "accent_color_light": "rgba(34, 139, 34, 0.2)",
+        "announcements": [
+          {
+            "type": "warning",
+            "text": "Mohammedan SC got relegated."
+          },
+          {
+            "type": "success",
+            "text": "Churchill Brothers FC Goa got promoted to the ISL."
+          }
+        ]
       }
     }
   }

@@ -6,6 +6,14 @@ import streamlit as st
 
 # Constant encoding for all CSV files
 CSV_ENCODING = "latin-1"
+TEAM_NAME_ALIASES = {
+    "Chennayin FC": "Chennaiyin FC",
+    "Chennaiyin FC": "Chennaiyin FC",
+    "Inter Kashi": "Inter Kashi",
+    "Inter Kashi FC": "Inter Kashi",
+    "SC Delhi": "Sporting Delhi",
+    "Sporting Delhi": "Sporting Delhi",
+}
 
 # Absolute project root — works regardless of working directory (fixes Cloud path issues)
 _PROJECT_ROOT = Path(__file__).parent.parent
@@ -71,8 +79,8 @@ def get_configured_league(league_name=None, season=None, data_dir=None):
     """Return the active league configuration, falling back to defaults."""
     default_config = {
         "league_name": "ISL",
-        "season": "2025-26",
-        "default_season": "2025-26",
+        "season": "2026-27",
+        "default_season": "2026-27",
         "data_dir": "data",
         "metadata": {
             "display_name": "Indian Super League",
@@ -195,6 +203,17 @@ def load_data(force_csv=False, league_config=None):
         st.error(f"Failed to load data files: {exc}")
         st.stop()
 
+    for column in ["team_name"]:
+        if column in teams.columns:
+            teams[column] = teams[column].replace(TEAM_NAME_ALIASES)
+
+    if "team" in players.columns:
+        players["team"] = players["team"].replace(TEAM_NAME_ALIASES)
+
+    for column in ["home_team", "away_team"]:
+        if column in matches.columns:
+            matches[column] = matches[column].replace(TEAM_NAME_ALIASES)
+
     # Normalize numeric columns safely
     numeric_match_cols = ["home_goals", "away_goals", "gameweek"]
     for col in numeric_match_cols:
@@ -242,13 +261,24 @@ def get_current_season(league_config=None):
     """Get the current season from config or default."""
     if league_config is None:
         league_config = get_configured_league()
-    return league_config.get("default_season") or league_config.get("season", "2025-26")
+    return league_config.get("default_season") or league_config.get("season", "2026-27")
 
 
 @st.cache_data
-def get_available_seasons(matches_df):
-    """Get list of available seasons from matches data."""
-    return sorted(matches_df["season"].unique().tolist())
+def get_available_seasons(matches_df, seasons_df=None):
+    """Get all seasons represented by match or season metadata."""
+    values = set(matches_df["season"].dropna().astype(str).unique().tolist())
+    if seasons_df is not None and "season" in seasons_df.columns:
+        values.update(seasons_df["season"].dropna().astype(str).unique().tolist())
+    return sorted(values)
+
+
+@st.cache_data
+def get_players_for_season(players_df, season):
+    """Get player rows for a season, with support for pre-season tagging."""
+    if "season" not in players_df.columns:
+        return players_df.copy()
+    return players_df[players_df["season"].astype(str) == str(season)].copy()
 
 
 @st.cache_data

@@ -16,7 +16,7 @@ teams, players, matches, seasons, teams_socials = load_data(league_config=league
 current_season = get_current_season(league_config)
 
 # Season selector dropdown
-available_seasons = get_available_seasons(matches)
+available_seasons = get_available_seasons(matches, seasons)
 selected_season = st.selectbox(
     "Select Season",
     available_seasons,

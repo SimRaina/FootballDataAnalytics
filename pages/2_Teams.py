@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 import os
 from pathlib import Path
-from utils.loader import load_data, get_current_season, get_configured_league
+from utils.loader import load_data, get_players_for_season, get_current_season, get_configured_league
 from utils.components import _resolve_logo_path
 from utils.standings import calculate_standings, get_team_stats
 from utils.stats import get_recent_form, get_head_to_head
@@ -59,7 +59,8 @@ with st.sidebar:
 team_selected = st.selectbox("Select Team", teams["team_name"])
 
 team_info = teams[teams["team_name"] == team_selected].iloc[0]
-team_players = players[players["team"] == team_selected]
+team_players = get_players_for_season(players, current_season)
+team_players = team_players[team_players["team"] == team_selected]
 season_matches = matches[matches["season"] == current_season]
 team_matches = season_matches[
     (season_matches["home_team"] == team_selected) |
@@ -268,9 +269,16 @@ with tab5:
     )
     
     if compare_team:
-        team1_stand = standings[standings["team_name"] == team_selected].iloc[0]
-        team2_stand = standings[standings["team_name"] == compare_team].iloc[0]
-        
+        team1_rows = standings[standings["team_name"] == team_selected]
+        team2_rows = standings[standings["team_name"] == compare_team]
+
+        if team1_rows.empty or team2_rows.empty:
+            st.info("Team comparisons will appear after completed matches are added for this season.")
+            st.stop()
+
+        team1_stand = team1_rows.iloc[0]
+        team2_stand = team2_rows.iloc[0]
+
         comparison_data = pd.DataFrame({
             team_selected: [
                 int(team1_stand["position"]),

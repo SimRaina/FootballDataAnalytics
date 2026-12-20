@@ -1,7 +1,7 @@
 import streamlit as st
 import plotly.express as px
 import pandas as pd
-from utils.loader import load_data, get_current_season, get_configured_league
+from utils.loader import load_data, get_current_season, get_configured_league, get_players_for_season
 from utils.stats import get_top_scorers, get_top_assists, get_efficiency_stats, get_assists_per_90, get_goalkeeper_stats
 
 st.set_page_config(page_title="Analytics & Statistics", layout="wide")
@@ -25,9 +25,14 @@ st.title("📊 Analytics & Statistics")
 league_config = get_configured_league()
 teams, players, matches, seasons, teams_socials = load_data(league_config=league_config)
 current_season = get_current_season(league_config)
+players = get_players_for_season(players, current_season)
 
 season_matches = matches[matches["season"] == current_season]
 season_matches_completed = season_matches[season_matches["match_status"] == "completed"]
+
+if len(season_matches_completed) == 0:
+    st.info(f"No completed matches have been recorded for {current_season} yet.")
+    st.stop()
 
 # Tab-based layout with combined tabs
 tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs([

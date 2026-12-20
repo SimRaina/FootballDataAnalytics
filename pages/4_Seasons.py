@@ -21,14 +21,14 @@ st.markdown("""
 st.title("📅 Seasons")
 
 # Season selector with current season as default
-available_seasons = seasons["season"].unique().tolist()
+available_seasons = sorted(seasons["season"].dropna().astype(str).unique().tolist(), reverse=True)
 default_index = available_seasons.index(current_season) if current_season in available_seasons else 0
 season_selected = st.selectbox("Select Season", available_seasons, index=default_index)
 
 season_data = seasons[seasons["season"] == season_selected].iloc[0]
 
 col1, col2, col3 = st.columns([2, 2, 1])
-col1.metric("Season Winner", season_data["winner"])
+col1.metric("Season Winner", season_data["winner"] if pd.notna(season_data["winner"]) else "N/A")
 col2.metric("Top Scorer", season_data["top_scorer"] if pd.notna(season_data["top_scorer"]) else "N/A")
 col3.metric("Top Goals", int(season_data["top_goals"]) if pd.notna(season_data["top_goals"]) else "N/A")
 

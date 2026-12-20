@@ -1,8 +1,8 @@
 import streamlit as st
 import pandas as pd
-from utils.loader import load_data, get_current_season, get_configured_league
+from utils.loader import load_data, get_current_season, get_configured_league, get_players_for_season
 from utils.standings import calculate_standings
-from utils.components import display_match_result
+from utils.components import display_match_result, render_announcements
 
 
 st.set_page_config(page_title="Dashboard", layout="wide")
@@ -30,11 +30,13 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 teams, players, matches, seasons, teams_socials = load_data()
+players = get_players_for_season(players, get_current_season())
 league_config = get_configured_league()
 current_season = get_current_season()
 
 st.title(f"{league_config.get('emoji', '⚽')} {league_config.get('display_name', league_config['league_name'])} Dashboard")
 st.markdown(f"**Season:** {current_season}")
+render_announcements(league_config)
 
 # ============= METRICS SECTION =============
 st.markdown("---")
@@ -97,18 +99,30 @@ with col5:
 # Row 2: Player Stats
 col1, col2, col3, col4, col5 = st.columns(5)
 
-top_scorer = players.sort_values(by="goals", ascending=False).iloc[0]
-top_assister = players.sort_values(by="assists", ascending=False).iloc[0]
-avg_age = round(players["age"].astype(float).mean(), 1)
-total_nationalities = players["nationality"].nunique()
+if len(players) > 0:
+    top_scorer = players.sort_values(by="goals", ascending=False).iloc[0]
+    top_assister = players.sort_values(by="assists", ascending=False).iloc[0]
+    avg_age = round(players["age"].astype(float).mean(), 1)
+    total_nationalities = players["nationality"].nunique()
+    top_scorer_name = top_scorer["name"]
+    top_scorer_goals = int(top_scorer["goals"])
+    top_assister_name = top_assister["name"]
+    top_assister_goals = int(top_assister["assists"])
+else:
+    top_scorer_name = "N/A"
+    top_scorer_goals = 0
+    top_assister_name = "N/A"
+    top_assister_goals = 0
+    avg_age = 0
+    total_nationalities = 0
 
 with col1:
     st.markdown(f"""
     <div class="metric-card">
         <div class="metric-value">⭐</div>
         <div class="metric-label">Top Scorer</div>
-        <div style="font-size: 14px; color: #58a6ff; margin-top: 8px;">{top_scorer['name']}</div>
-        <div style="font-size: 12px; color: #8b949e;">{int(top_scorer['goals'])} goals</div>
+        <div style="font-size: 14px; color: #58a6ff; margin-top: 8px;">{top_scorer_name}</div>
+        <div style="font-size: 12px; color: #8b949e;">{top_scorer_goals} goals</div>
     </div>
     """, unsafe_allow_html=True)
 
@@ -117,8 +131,8 @@ with col2:
     <div class="metric-card">
         <div class="metric-value">🎨</div>
         <div class="metric-label">Top Assister</div>
-        <div style="font-size: 14px; color: #58a6ff; margin-top: 8px;">{top_assister['name']}</div>
-        <div style="font-size: 12px; color: #8b949e;">{int(top_assister['assists'])} assists</div>
+        <div style="font-size: 14px; color: #58a6ff; margin-top: 8px;">{top_assister_name}</div>
+        <div style="font-size: 12px; color: #8b949e;">{top_assister_goals} assists</div>
     </div>
     """, unsafe_allow_html=True)
 
@@ -151,10 +165,13 @@ st.dataframe(display_standings, use_container_width=True, hide_index=True)
 col1, col2 = st.columns(2)
 
 with col1:
-    st.caption(f"📍 Top team: **{standings.iloc[0]['team_name']}** with {int(standings.iloc[0]['points'])} points")
+    if len(standings) > 0:
+        st.caption(f"📍 Top team: **{standings.iloc[0]['team_name']}** with {int(standings.iloc[0]['points'])} points")
+    else:
+        st.caption("📍 Top team: **N/A**")
 
 with col2:
-    st.caption(f"🏆 Teams in competition: **{len(standings)}** teams")
+    st.caption(f"🏆 Teams in competition: **{len(teams)}** teams")
 
 # ============= RECENT MATCHES SECTION =============
 st.markdown("---")

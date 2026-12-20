@@ -27,6 +27,14 @@ Each league folder should contain these files:
 
 The app also supports optional league-specific files such as isl_table.json for chart pages.
 
+## Updating to a new season
+
+1. Set `current_league.default_season` and `current_league.season` in `config/league_config.json` to the new season (for example, `2026-27`).
+2. Add `2026-27,,,` or final season metadata to `data/isl/seasons.csv`.
+3. Add 2026-27 rows to `data/isl/matches.csv` using `match_status` values of `completed` or `upcoming`.
+4. Add 2026-27 player rows to `data/isl/players.csv` and set the `season` column for every row.
+5. Delete `data/isl/processed.pkl` once, or call `load_data(force_csv=True)`, so the Streamlit cache is rebuilt from the CSV files.
+
 ## 🏆 Supported leagues
 
 - ISL
@@ -58,18 +66,17 @@ The dashboard will open at http://localhost:8501.
 ### Run smoke tests locally
 
 The project includes comprehensive smoke tests that validate:
-- Data loading and integrity
-- Core calculations (standings, efficiency stats)
-- All page syntax and imports
-- Utility modules
+- The landing page loads
+- Every page under `pages/` loads
+- Streamlit elements and tabs execute without uncaught exceptions
 
 ```bash
-python tests/smoke_test.py
+python -m unittest tests/smoke_test.py
 ```
 
 ### Automated testing with GitHub Actions
 
-Smoke tests automatically run on every push to `main`, `master`, or `develop` branches and on all pull requests. Tests are executed across Python 3.11.
+Smoke tests automatically run on every push to `main`, `master`, or `develop`, on pull requests, and through manual workflow dispatch. Tests run on Python 3.11.
 
 View test status:
 - Check the badge at the top of this README
