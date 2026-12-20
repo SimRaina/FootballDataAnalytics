@@ -56,7 +56,26 @@ with st.sidebar:
         st.rerun()
 
 # Team selector
-team_selected = st.selectbox("Select Team", teams["team_name"])
+DISABLED_TEAM_NAMES = {"Mohammedan SC"}
+team_names = list(teams["team_name"].unique())
+
+
+def prevent_disabled_team_selection():
+    selected_team = st.session_state.get("team_selected")
+    if selected_team in DISABLED_TEAM_NAMES:
+        st.session_state.team_selected = team_names[0]
+        st.session_state.disabled_team_selected = True
+
+
+team_selected = st.selectbox(
+    "Select Team",
+    team_names,
+    key="team_selected",
+    on_change=prevent_disabled_team_selection,
+)
+
+if st.session_state.pop("disabled_team_selected", False):
+    st.info("Mohammedan SC is not available for the latest season.")
 
 team_info = teams[teams["team_name"] == team_selected].iloc[0]
 team_players = get_players_for_season(players, current_season)

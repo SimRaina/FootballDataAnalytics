@@ -49,6 +49,21 @@ class ApplicationSmokeTest(unittest.TestCase):
         dropdown_team_names = set(team_selectors[0].options)
         self.assertEqual(team_names, dropdown_team_names)
 
+    def test_mohammedan_sc_selection_is_blocked_on_latest_season(self):
+        app = AppTest.from_file(str(PROJECT_ROOT / "pages" / "2_Teams.py"), default_timeout=30)
+        app.run()
+
+        team_selectors = [selectbox for selectbox in app.selectbox if selectbox.label == "Select Team"]
+        self.assertTrue(team_selectors)
+
+        team_selectors[0].select("Mohammedan SC")
+        app.run()
+
+        self.assertFalse(list(app.exception))
+        updated_team_selectors = [selectbox for selectbox in app.selectbox if selectbox.label == "Select Team"]
+        self.assertEqual(updated_team_selectors[0].value, updated_team_selectors[0].options[0])
+        self.assertTrue(any("not available for the latest season" in str(info.value) for info in app.info))
+
     def test_churchill_brothers_players_match_team_name_and_season(self):
         from utils.loader import get_current_season, get_players_for_season, load_data
 
