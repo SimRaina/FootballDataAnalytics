@@ -51,9 +51,6 @@ Thumbs.db
 .pytest_cache/
 *.tmp
 
-# Tests
-/tests
-
 # Project specific (optional - only if you want to exclude)
 # Uncomment these if needed:
 # *.pdf
