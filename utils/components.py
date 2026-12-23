@@ -117,8 +117,10 @@ def display_matches_table(matches_df, columns=None, sort_by="date", ascending=Fa
             .eq("upcoming")
         )
         if "home_goals" in display_df.columns:
+            display_df["home_goals"] = display_df["home_goals"].astype(object)
             display_df.loc[upcoming_rows, "home_goals"] = ""
         if "away_goals" in display_df.columns:
+            display_df["away_goals"] = display_df["away_goals"].astype(object)
             display_df.loc[upcoming_rows, "away_goals"] = ""
     
     # Convert date to datetime for proper sorting if it exists
