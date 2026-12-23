@@ -106,6 +106,20 @@ def display_matches_table(matches_df, columns=None, sort_by="date", ascending=Fa
         return
     
     display_df = matches_df[columns].copy()
+
+    # Upcoming fixtures should not show CSV fill values (0/0) as scores.
+    if "match_status" in matches_df.columns:
+        upcoming_rows = (
+            matches_df["match_status"]
+            .astype(str)
+            .str.strip()
+            .str.lower()
+            .eq("upcoming")
+        )
+        if "home_goals" in display_df.columns:
+            display_df.loc[upcoming_rows, "home_goals"] = ""
+        if "away_goals" in display_df.columns:
+            display_df.loc[upcoming_rows, "away_goals"] = ""
     
     # Convert date to datetime for proper sorting if it exists
     if "date" in display_df.columns:

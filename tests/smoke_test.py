@@ -102,6 +102,38 @@ class ApplicationSmokeTest(unittest.TestCase):
 
         self.assertEqual(len(standings), len(participating_team_names))
 
+    def test_upcoming_fixtures_ignore_blank_rows_and_gameweek_zero(self):
+        app = AppTest.from_file(str(PROJECT_ROOT / "pages" / "8_Fixtures.py"), default_timeout=30)
+        app.run()
+
+        self.assertFalse(list(app.exception))
+        gameweek_selectors = [
+            selectbox for selectbox in app.selectbox
+            if selectbox.label == "Select Gameweek" and selectbox.key == "gw_upcoming"
+        ]
+        self.assertTrue(gameweek_selectors)
+        options = list(gameweek_selectors[0].options)
+        self.assertTrue(options)
+        self.assertNotIn(0, options)
+        self.assertTrue(all(int(gameweek) > 0 for gameweek in options))
+
+    def test_upcoming_matches_hide_goal_scores(self):
+        from utils.components import display_matches_table
+        import pandas as pd
+
+        upcoming = pd.DataFrame([{
+            "date": "25-12-2026",
+            "gameweek": 12,
+            "home_team": "Team A",
+            "home_goals": 0,
+            "away_team": "Team B",
+            "away_goals": 0,
+            "venue": "Stadium",
+            "match_status": "upcoming",
+        }])
+
+        display_matches_table(upcoming, sort_by="date", ascending=True)
+
 
 if __name__ == "__main__":
     unittest.main()

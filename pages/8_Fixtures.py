@@ -17,6 +17,27 @@ current_season = get_current_season()
 completed = get_completed_matches(matches, current_season).sort_values("date", ascending=False)
 upcoming = get_upcoming_matches(matches, current_season).sort_values("date", ascending=True)
 
+def valid_match_rows(matches_df):
+    """Ignore blank fixtures and rows without a valid team pair or gameweek."""
+    valid = matches_df.copy()
+    required_columns = ["home_team", "away_team", "gameweek"]
+    for column in required_columns:
+        if column not in valid.columns:
+            return valid.iloc[0:0]
+    valid = valid[
+        valid["home_team"].notna()
+        & valid["away_team"].notna()
+        & valid["home_team"].astype(str).str.strip().ne("")
+        & valid["away_team"].astype(str).str.strip().ne("")
+    ]
+    valid["gameweek"] = pd.to_numeric(valid["gameweek"], errors="coerce")
+    valid = valid[valid["gameweek"].notna() & valid["gameweek"].gt(0)]
+    valid["gameweek"] = valid["gameweek"].astype(int)
+    return valid
+
+completed = valid_match_rows(completed)
+upcoming = valid_match_rows(upcoming)
+
 # Create tabs
 tab1, tab2 = st.tabs(["Results", "Upcoming Fixtures"])
 
