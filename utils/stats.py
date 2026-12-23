@@ -15,12 +15,11 @@ def get_top_assists(players_df, limit=10):
 
 
 @st.cache_data
-def get_efficiency_stats(players_df, limit=10):
+def get_efficiency_stats(players_df, limit=10, minimum_minutes=500):
     """Calculate goals per 90 minutes for players with sufficient minutes."""
     players = players_df.copy()
     
-    # Filter players with at least 500 minutes
-    players = players[players["minutes"] >= 500].copy()
+    players = players[players["minutes"] >= minimum_minutes].copy()
 
     # Ensure minutes > 0 and compute per-90 safely
     players["minutes"] = pd.to_numeric(players["minutes"], errors="coerce").fillna(0)
@@ -37,12 +36,11 @@ def get_efficiency_stats(players_df, limit=10):
 
 
 @st.cache_data
-def get_assists_per_90(players_df, limit=10):
+def get_assists_per_90(players_df, limit=10, minimum_minutes=500):
     """Calculate assists per 90 minutes for players with sufficient minutes."""
     players = players_df.copy()
     
-    # Filter players with at least 500 minutes
-    players = players[players["minutes"] >= 500].copy()
+    players = players[players["minutes"] >= minimum_minutes].copy()
 
     players["minutes"] = pd.to_numeric(players["minutes"], errors="coerce").fillna(0)
     players["assists"] = pd.to_numeric(players["assists"], errors="coerce").fillna(0)

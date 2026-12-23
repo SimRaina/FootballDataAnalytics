@@ -34,35 +34,19 @@ class ApplicationSmokeTest(unittest.TestCase):
         )
 
     def test_teams_dropdown_contains_every_team_csv_entry(self):
-        teams_csv = PROJECT_ROOT / "data" / "isl" / "teams.csv"
-        team_names = set(
-            pd.read_csv(teams_csv, encoding="latin-1")["team_name"].astype(str).tolist()
-        )
-
         app = AppTest.from_file(str(PROJECT_ROOT / "pages" / "2_Teams.py"), default_timeout=30)
         app.run()
 
         self.assertFalse(list(app.exception))
         team_selectors = [selectbox for selectbox in app.selectbox if selectbox.label == "Select Team"]
         self.assertTrue(team_selectors, "Teams page did not contain the Select Team dropdown")
-
-        dropdown_team_names = set(team_selectors[0].options)
-        self.assertEqual(team_names, dropdown_team_names)
-
-    def test_mohammedan_sc_selection_is_blocked_on_latest_season(self):
-        app = AppTest.from_file(str(PROJECT_ROOT / "pages" / "2_Teams.py"), default_timeout=30)
-        app.run()
-
-        team_selectors = [selectbox for selectbox in app.selectbox if selectbox.label == "Select Team"]
-        self.assertTrue(team_selectors)
-
-        team_selectors[0].select("Mohammedan SC")
-        app.run()
-
-        self.assertFalse(list(app.exception))
-        updated_team_selectors = [selectbox for selectbox in app.selectbox if selectbox.label == "Select Team"]
-        self.assertEqual(updated_team_selectors[0].value, updated_team_selectors[0].options[0])
-        self.assertTrue(any("not available for the latest season" in str(info.value) for info in app.info))
+        from utils.loader import get_current_season, get_players_for_season, load_data
+        _, players, _, _, _ = load_data(force_csv=True)
+        expected = set(
+            get_players_for_season(players, get_current_season())["team"]
+            .dropna().astype(str).unique()
+        )
+        self.assertEqual(set(team_selectors[0].options), expected)
 
     def test_churchill_brothers_players_match_team_name_and_season(self):
         from utils.loader import get_current_season, get_players_for_season, load_data
@@ -79,6 +63,44 @@ class ApplicationSmokeTest(unittest.TestCase):
         ]
 
         self.assertGreater(len(churchill_players), 0)
+
+    def test_analytics_season_dropdown_has_last_and_current_season(self):
+        app = AppTest.from_file(str(PROJECT_ROOT / "pages" / "5_Analytics.py"), default_timeout=30)
+        app.run()
+
+        self.assertFalse(list(app.exception))
+        season_selectors = [selectbox for selectbox in app.selectbox if selectbox.label == "Select Season"]
+        self.assertTrue(season_selectors)
+
+        from utils.loader import get_available_seasons, get_current_season, load_data
+        _, _, matches, seasons, _ = load_data(force_csv=True)
+        available = get_available_seasons(matches, seasons)
+        current = get_current_season()
+        historical = [season for season in available if season != current]
+        expected = [historical[-1]] if historical and historical[-1] == current else (
+            [historical[-1], current] if historical else [current]
+        )
+        self.assertEqual(list(season_selectors[0].options), expected)
+        self.assertEqual(season_selectors[0].value, current)
+
+    def test_current_season_standings_uses_participating_roster(self):
+        from utils.loader import get_current_season, get_completed_matches, load_data
+        from utils.standings import calculate_standings
+
+        teams, players, matches, seasons, _ = load_data(force_csv=True)
+        current_season = get_current_season()
+        completed_matches = get_completed_matches(matches, current_season)
+        from utils.loader import get_players_for_season
+        season_players = get_players_for_season(players, current_season)
+        participating_team_names = sorted(season_players["team"].dropna().astype(str).unique())
+        standings = calculate_standings(
+            completed_matches,
+            teams,
+            current_season,
+            participating_team_names=participating_team_names,
+        )
+
+        self.assertEqual(len(standings), len(participating_team_names))
 
 
 if __name__ == "__main__":

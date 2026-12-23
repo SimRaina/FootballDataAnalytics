@@ -6,17 +6,6 @@ import streamlit as st
 
 # Constant encoding for all CSV files
 CSV_ENCODING = "latin-1"
-TEAM_NAME_ALIASES = {
-    "Chennayin FC": "Chennaiyin FC",
-    "Chennaiyin FC": "Chennaiyin FC",
-    "Inter Kashi": "Inter Kashi",
-    "Inter Kashi FC": "Inter Kashi",
-    "SC Delhi": "Sporting Delhi",
-    "Sporting Delhi": "Sporting Delhi",
-    "Churchill Brothers": "Churchill Brothers SC Goa",
-    "Churchill Brothers SC Goa": "Churchill Brothers SC Goa",
-}
-
 # Absolute project root — works regardless of working directory (fixes Cloud path issues)
 _PROJECT_ROOT = Path(__file__).parent.parent
 CONFIG_PATH = _PROJECT_ROOT / "config" / "league_config.json"
@@ -80,13 +69,16 @@ def render_league_selector(location="top"):
 def get_configured_league(league_name=None, season=None, data_dir=None):
     """Return the active league configuration, falling back to defaults."""
     default_config = {
-        "league_name": "ISL",
-        "season": "2026-27",
-        "default_season": "2026-27",
+        "league_name": "League",
+        "season": "",
+        "default_season": "",
         "data_dir": "data",
+        "team_name_aliases": {},
+        "minimum_efficiency_minutes": 500,
+        "leaderboard_limit": 15,
         "metadata": {
-            "display_name": "Indian Super League",
-            "page_title": "ISL Dashboard",
+            "display_name": "Football League",
+            "page_title": "Football Dashboard",
             "emoji": "⚽",
             "subtitle": "Your complete platform for Indian Super League data analysis, team evaluation, and professional scouting.",
         },
@@ -107,6 +99,9 @@ def get_configured_league(league_name=None, season=None, data_dir=None):
                 "season": current_cfg.get("season", current_cfg.get("default_season", default_config["season"])),
                 "default_season": current_cfg.get("default_season", current_cfg.get("season", default_config["default_season"])),
                 "data_dir": current_cfg.get("data_dir", default_config["data_dir"]),
+                "team_name_aliases": current_cfg.get("team_name_aliases", {}),
+                "minimum_efficiency_minutes": current_cfg.get("minimum_efficiency_minutes", default_config["minimum_efficiency_minutes"]),
+                "leaderboard_limit": current_cfg.get("leaderboard_limit", default_config["leaderboard_limit"]),
             })
             metadata = dict(default_config["metadata"])
             metadata.update(current_cfg.get("metadata", {}) or {})
@@ -127,6 +122,9 @@ def get_configured_league(league_name=None, season=None, data_dir=None):
             "season": loaded.get("season", loaded.get("default_season", default_config["season"])),
             "default_season": loaded.get("default_season", loaded.get("season", default_config["default_season"])),
             "data_dir": loaded.get("data_dir", default_config["data_dir"]),
+            "team_name_aliases": loaded.get("team_name_aliases", {}),
+            "minimum_efficiency_minutes": loaded.get("minimum_efficiency_minutes", default_config["minimum_efficiency_minutes"]),
+            "leaderboard_limit": loaded.get("leaderboard_limit", default_config["leaderboard_limit"]),
         })
         metadata = dict(default_config["metadata"])
         metadata.update(loaded.get("metadata", {}) or {})
@@ -213,14 +211,20 @@ def load_data(force_csv=False, league_config=None):
 
     for column in ["team_name"]:
         if column in teams.columns:
-            teams[column] = teams[column].replace(TEAM_NAME_ALIASES)
+            teams[column] = teams[column].replace(
+                league_config.get("team_name_aliases", {}) or {}
+            )
 
     if "team" in players.columns:
-        players["team"] = players["team"].replace(TEAM_NAME_ALIASES)
+        players["team"] = players["team"].replace(
+            league_config.get("team_name_aliases", {}) or {}
+        )
 
     for column in ["home_team", "away_team"]:
         if column in matches.columns:
-            matches[column] = matches[column].replace(TEAM_NAME_ALIASES)
+            matches[column] = matches[column].replace(
+                league_config.get("team_name_aliases", {}) or {}
+            )
 
     # Normalize numeric columns safely
     numeric_match_cols = ["home_goals", "away_goals", "gameweek"]
@@ -269,7 +273,7 @@ def get_current_season(league_config=None):
     """Get the current season from config or default."""
     if league_config is None:
         league_config = get_configured_league()
-    return league_config.get("default_season") or league_config.get("season", "2026-27")
+    return league_config.get("default_season") or league_config.get("season", "")
 
 
 @st.cache_data

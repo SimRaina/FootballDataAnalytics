@@ -1,6 +1,7 @@
 from pathlib import Path
 import streamlit as st
 import pandas as pd
+import plotly.express as px
 import plotly.graph_objects as go
 import json
 from utils.loader import load_data, get_current_season, get_configured_league
@@ -69,22 +70,12 @@ with tab1:
     
     bumpy_df = pd.DataFrame(bumpy_data)
     
-    # Define colors for each team
+    # Assign a stable palette dynamically so charts work for any league.
+    palette = px.colors.qualitative.Plotly
+    teams = list(bumpy_df["Team"].dropna().astype(str).unique())
     team_colors = {
-        "Mohun Bagan": "#1B4B3F",
-        "Mumbai City FC": "#00509E",
-        "East Bengal": "#DC143C",
-        "FC Goa": "#FF6B35",
-        "Bengaluru FC": "#003D7A",
-        "Kerala Blasters FC": "#FDB913",
-        "Chennayin FC": "#0066CC",
-        "NorthEast United FC": "#E30613",
-        "Odisha FC": "#FF6B00",
-        "Jamshedpur FC": "#FF0000",
-        "Punjab FC": "#DC143C",
-        "Mohammedan SC": "#000000",
-        "Inter Kashi": "#FF7F00",
-        "SC Delhi": "#003366"
+        team: palette[index % len(palette)]
+        for index, team in enumerate(sorted(teams))
     }
     
     # Create interactive bumpy chart using plotly

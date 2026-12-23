@@ -1,7 +1,7 @@
 import streamlit as st
 import plotly.express as px
 import pandas as pd
-from utils.loader import load_data, get_current_season, get_configured_league, get_players_for_season
+from utils.loader import load_data, get_current_season, get_configured_league, get_available_seasons, get_players_for_season
 from utils.stats import get_top_scorers, get_top_assists, get_efficiency_stats, get_assists_per_90, get_goalkeeper_stats
 
 st.set_page_config(page_title="Analytics & Statistics", layout="wide")
@@ -25,14 +25,23 @@ st.title("📊 Analytics & Statistics")
 league_config = get_configured_league()
 teams, players, matches, seasons, teams_socials = load_data(league_config=league_config)
 current_season = get_current_season(league_config)
-players = get_players_for_season(players, current_season)
 
-season_matches = matches[matches["season"] == current_season]
+available_seasons = get_available_seasons(matches, seasons)
+historical_seasons = [season for season in available_seasons if season != current_season]
+last_season = historical_seasons[-1] if historical_seasons else current_season
+season_options = [last_season] if last_season == current_season else [last_season, current_season]
+
+selected_season = st.selectbox(
+    "Select Season",
+    season_options,
+    index=season_options.index(current_season),
+)
+
+players = get_players_for_season(players, selected_season)
+season_matches = matches[matches["season"] == selected_season]
 season_matches_completed = season_matches[season_matches["match_status"] == "completed"]
-
-if len(season_matches_completed) == 0:
-    st.info(f"No completed matches have been recorded for {current_season} yet.")
-    st.stop()
+leaderboard_limit = league_config.get("leaderboard_limit", 15)
+minimum_efficiency_minutes = league_config.get("minimum_efficiency_minutes", 500)
 
 # Tab-based layout with combined tabs
 tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs([
@@ -46,6 +55,8 @@ tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs([
 
 with tab1:
     st.subheader("Team Performance Metrics")
+    if season_matches_completed.empty:
+        st.info(f"No completed matches have been recorded for {selected_season} yet.")
     
     # Goals Analysis Charts
     st.markdown("#### 📊 Goals Analysis")
@@ -111,7 +122,10 @@ with tab1:
                 "Goals Against": away["home_goals"].sum(),
             })
     
-    performance_df = pd.DataFrame(home_performance + away_performance)
+    performance_df = pd.DataFrame(
+        home_performance + away_performance,
+        columns=["Team", "Venue", "Matches", "Wins", "Draws", "Losses", "Goals For", "Goals Against"],
+    )
     
     col1, col2 = st.columns(2)
     
@@ -149,13 +163,13 @@ with tab1:
     st.dataframe(home_away_df, use_container_width=True, hide_index=True)
 
 with tab2:
-    st.subheader(f"🥅 Top Scorers & 🎯 Assists - {current_season} Season")
+    st.subheader(f"🥅 Top Scorers & 🎯 Assists - {selected_season} Season")
     
     col1, col2 = st.columns(2)
     
     with col1:
         st.markdown("#### 🥅 Top Scorers")
-        top_scorers = get_top_scorers(players, limit=15)
+        top_scorers = get_top_scorers(players, limit=leaderboard_limit)
         
         # Format and display
         display_scorers = top_scorers.copy()
@@ -171,7 +185,7 @@ with tab2:
     
     with col2:
         st.markdown("#### 🎯 Top Assist Providers")
-        top_assists = get_top_assists(players, limit=15)
+        top_assists = get_top_assists(players, limit=leaderboard_limit)
         
         # Format and display
         display_assists = top_assists.copy()
@@ -191,8 +205,8 @@ with tab3:
     col1, col2 = st.columns(2)
     
     with col1:
-        st.write("**Goals per 90 Minutes (Min. 500 mins)**")
-        efficiency = get_efficiency_stats(players, limit=15)
+        st.write(f"**Goals per 90 Minutes (Min. {minimum_efficiency_minutes} mins)**")
+        efficiency = get_efficiency_stats(players, limit=leaderboard_limit, minimum_minutes=minimum_efficiency_minutes)
         
         if len(efficiency) > 0:
             display_efficiency = efficiency.copy()
@@ -203,11 +217,11 @@ with tab3:
             fig = px.bar(display_efficiency, x="Player", y="Goals/90", color="Team", title="Goals per 90 Minutes")
             st.plotly_chart(fig, use_container_width=True)
         else:
-            st.info("No players have reached 500 minutes of play yet.")
+            st.info(f"No players have reached {minimum_efficiency_minutes} minutes of play yet.")
     
     with col2:
-        st.write("**Assists per 90 Minutes (Min. 500 mins)**")
-        assists_eff = get_assists_per_90(players, limit=15)
+        st.write(f"**Assists per 90 Minutes (Min. {minimum_efficiency_minutes} mins)**")
+        assists_eff = get_assists_per_90(players, limit=leaderboard_limit, minimum_minutes=minimum_efficiency_minutes)
         
         if len(assists_eff) > 0:
             display_assists_eff = assists_eff.copy()
@@ -218,7 +232,7 @@ with tab3:
             fig = px.bar(display_assists_eff, x="Player", y="Assists/90", color="Team", title="Assists per 90 Minutes")
             st.plotly_chart(fig, use_container_width=True)
         else:
-            st.info("No players have reached 500 minutes of play yet.")
+            st.info(f"No players have reached {minimum_efficiency_minutes} minutes of play yet.")
 
 with tab4:
     st.subheader("📊 Compare Multiple Players")
@@ -333,7 +347,7 @@ with tab6:
     st.subheader("🧤 Goalkeeper Statistics")
     
     # Get goalkeeper stats
-    gk_stats = get_goalkeeper_stats(players, matches, teams)
+    gk_stats = get_goalkeeper_stats(players, season_matches_completed, teams)
     
     if len(gk_stats) > 0:
         col1, col2 = st.columns(2)

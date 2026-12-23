@@ -6,6 +6,14 @@
       "season": "2026-27",
       "default_season": "2026-27",
       "data_dir": "data/isl",
+      "team_name_aliases": {
+        "Chennayin FC": "Chennaiyin FC",
+        "Inter Kashi FC": "Inter Kashi",
+        "SC Delhi": "Sporting Delhi",
+        "Churchill Brothers": "Churchill Brothers SC Goa"
+      },
+      "minimum_efficiency_minutes": 500,
+      "leaderboard_limit": 15,
       "metadata": {
         "display_name": "Indian Super League",
         "page_title": "ISL Dashboard",
@@ -14,6 +22,10 @@
         "accent_color": "#228B22",
         "accent_color_light": "rgba(34, 139, 34, 0.2)",
         "announcements": [
+          {
+            "type": "warning",
+            "text": "Jamshedpur FC withdrew from the ISL."
+          },
           {
             "type": "warning",
             "text": "Mohammedan SC got relegated."

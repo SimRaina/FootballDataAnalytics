@@ -46,6 +46,7 @@ season_matches = matches[matches["season"] == current_season]
 completed_matches = season_matches[season_matches["match_status"] == "completed"]
 total_goals = completed_matches["home_goals"].sum() + completed_matches["away_goals"].sum()
 total_matches = len(completed_matches)
+current_season_team_names = sorted(players["team"].dropna().astype(str).unique())
 
 # Row 1: Basic Stats
 col1, col2, col3, col4, col5 = st.columns(5)
@@ -55,7 +56,7 @@ with col1:
     <div class="metric-card">
         <div class="metric-value">🏆</div>
         <div class="metric-label">Teams</div>
-        <div class="metric-value">{len(teams)}</div>
+        <div class="metric-value">{len(current_season_team_names)}</div>
     </div>
     """, unsafe_allow_html=True)
 
@@ -157,7 +158,12 @@ with col4:
 # ============= STANDINGS SECTION =============
 st.markdown("---")
 st.subheader("⚡ Current League Standings")
-standings = calculate_standings(completed_matches, teams, current_season)
+standings = calculate_standings(
+    completed_matches,
+    teams,
+    current_season,
+    participating_team_names=current_season_team_names,
+)
 display_standings = standings[["position", "team_name", "matches_played", "points", "goal_difference"]]
 display_standings.columns = ["Pos", "Team", "P", "Pts", "GD"]
 st.dataframe(display_standings, use_container_width=True, hide_index=True)
@@ -171,7 +177,7 @@ with col1:
         st.caption("📍 Top team: **N/A**")
 
 with col2:
-    st.caption(f"🏆 Teams in competition: **{len(teams)}** teams")
+    st.caption(f"🏆 Teams in competition: **{len(standings)}** teams")
 
 # ============= RECENT MATCHES SECTION =============
 st.markdown("---")

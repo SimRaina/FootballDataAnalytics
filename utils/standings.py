@@ -3,7 +3,7 @@ import streamlit as st
 
 
 @st.cache_data
-def calculate_standings(matches_df, teams_df, season=None):
+def calculate_standings(matches_df, teams_df, season=None, participating_team_names=None):
     """
     Vectorized calculation of league standings.
 
@@ -38,7 +38,7 @@ def calculate_standings(matches_df, teams_df, season=None):
         return df
 
     # Home side aggregations
-    home = matches.groupby("home_team").agg(
+    home = matches.groupby("home_team", observed=True).agg(
         matches_home=("home_team", "count"),
         goals_for_home=("home_goals", "sum"),
         goals_against_home=("away_goals", "sum"),
@@ -48,7 +48,7 @@ def calculate_standings(matches_df, teams_df, season=None):
     )
 
     # Away side aggregations
-    away = matches.groupby("away_team").agg(
+    away = matches.groupby("away_team", observed=True).agg(
         matches_away=("away_team", "count"),
         goals_for_away=("away_goals", "sum"),
         goals_against_away=("home_goals", "sum"),
@@ -81,7 +81,16 @@ def calculate_standings(matches_df, teams_df, season=None):
     agg_df = agg.reset_index()
     agg_df["team_name"] = agg_df["team_name"].astype(str)
 
-    standings_df = teams_meta.merge(agg_df, on="team_name", how="left")
+    if participating_team_names is not None:
+        participating_team_names = {
+            str(team_name) for team_name in participating_team_names
+        }
+    else:
+        participating_team_names = set(agg_df["team_name"].astype(str))
+    teams_meta = teams_meta[
+        teams_meta["team_name"].astype(str).isin(participating_team_names)
+    ].copy()
+    standings_df = teams_meta.merge(agg_df, on="team_name", how="inner")
 
     # Fill numeric columns only
     numeric_cols = [

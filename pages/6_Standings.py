@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-from utils.loader import load_data, get_current_season, get_available_seasons, get_completed_matches, get_configured_league
+from utils.loader import load_data, get_current_season, get_available_seasons, get_completed_matches, get_configured_league, get_players_for_season
 from utils.standings import calculate_standings
 from utils.styles import apply_dark_theme
 
@@ -25,7 +25,18 @@ selected_season = st.selectbox(
 
 # Calculate and display standings - only use completed matches
 completed_matches = get_completed_matches(matches, selected_season)
-standings = calculate_standings(completed_matches, teams, selected_season)
+season_players = get_players_for_season(players, selected_season)
+participating_team_names = None
+if "team" in season_players.columns:
+    season_team_names = sorted(season_players["team"].dropna().astype(str).unique())
+    if season_team_names:
+        participating_team_names = season_team_names
+standings = calculate_standings(
+    completed_matches,
+    teams,
+    selected_season,
+    participating_team_names=participating_team_names,
+)
 
 st.subheader(f"{selected_season} Season Standings")
 
