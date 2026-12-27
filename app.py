@@ -16,7 +16,7 @@ st.markdown(
 )
 selected_league = league_config["league_name"]
 st.info(
-    f"You are currently viewing the app with League: {selected_league} selected. "
+    f"You are currently viewing the app with League: {selected_league} selected.\n\n"
     "Please change to your desired League on the left sidebar."
 )
 

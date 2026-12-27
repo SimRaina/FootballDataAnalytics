@@ -65,14 +65,14 @@ def render_league_selector(location="top"):
             unsafe_allow_html=True,
         )
         selected_name = st.sidebar.selectbox(
-            "Choose League & Season",
+            "Choose League",
             names,
             index=names.index(st.session_state.selected_league) if st.session_state.selected_league in names else 0,
             key="selected_league",
         )
     else:
         selected_name = st.selectbox(
-            "Choose League & Season",
+            "Choose League",
             names,
             index=names.index(st.session_state.selected_league) if st.session_state.selected_league in names else 0,
             key="selected_league",

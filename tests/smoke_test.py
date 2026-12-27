@@ -18,7 +18,7 @@ class ApplicationSmokeTest(unittest.TestCase):
         self.assertFalse(list(app.exception))
         selectors = [
             selectbox for selectbox in app.selectbox
-            if selectbox.label == "Choose League & Season"
+            if selectbox.label == "Choose League"
         ]
         self.assertTrue(selectors, "Landing page did not contain the league selector")
         self.assertIn("ISL", selectors[0].options)
@@ -72,7 +72,7 @@ class ApplicationSmokeTest(unittest.TestCase):
 
         league_selectors = [
             selectbox for selectbox in app.selectbox
-            if selectbox.label == "Choose League & Season"
+            if selectbox.label == "Choose League"
         ]
         self.assertTrue(league_selectors)
         league_selectors[0].select("EPL")

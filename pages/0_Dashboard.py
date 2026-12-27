@@ -35,7 +35,7 @@ teams, players, matches, seasons, teams_socials = load_data(league_config=league
 current_season = get_current_season(league_config)
 players = get_players_for_season(players, current_season)
 
-st.title(f"{league_config.get('emoji', '⚽')} {league_config.get('display_name', league_config['league_name'])} Dashboard")
+st.title(f"{league_config.get('display_name', league_config['league_name'])} Dashboard")
 st.markdown(f"**Season:** {current_season}")
 
 # ============= METRICS SECTION =============
