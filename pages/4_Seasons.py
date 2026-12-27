@@ -1,6 +1,11 @@
 import streamlit as st
 import pandas as pd
-from utils.loader import load_data, get_current_season, render_league_selector
+from utils.loader import (
+    load_data,
+    get_available_seasons,
+    get_current_season,
+    render_league_selector,
+)
 
 league_config = render_league_selector(location="sidebar")
 teams, players, matches, seasons, teams_socials = load_data(league_config=league_config)
@@ -22,11 +27,14 @@ st.markdown("""
 st.title("📅 Seasons")
 
 # Season selector with current season as default
-available_seasons = sorted(seasons["season"].dropna().astype(str).unique().tolist(), reverse=True)
+available_seasons = sorted(get_available_seasons(matches, seasons), reverse=True)
 default_index = available_seasons.index(current_season) if current_season in available_seasons else 0
 season_selected = st.selectbox("Select Season", available_seasons, index=default_index)
 
-season_data = seasons[seasons["season"] == season_selected].iloc[0]
+season_rows = seasons[seasons["season"].astype(str) == str(season_selected)]
+season_data = season_rows.iloc[0] if not season_rows.empty else pd.Series(
+    {"winner": None, "top_scorer": None, "top_goals": None}
+)
 
 col1, col2, col3 = st.columns([2, 2, 1])
 col1.metric("Season Winner", season_data["winner"] if pd.notna(season_data["winner"]) else "N/A")

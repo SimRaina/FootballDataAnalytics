@@ -162,7 +162,6 @@ def get_configured_league(league_name=None, season=None, data_dir=None):
     return config
 
 
-@st.cache_data
 def load_data(force_csv=False, league_config=None):
     """Load all data from CSV files with caching and type optimization.
 
@@ -218,6 +217,8 @@ def load_data(force_csv=False, league_config=None):
         players = pd.read_csv(data_dir / "players.csv", encoding=CSV_ENCODING, low_memory=False)
         matches = pd.read_csv(data_dir / "matches.csv", encoding=CSV_ENCODING, low_memory=False, parse_dates=["date"], dayfirst=True)
         seasons = pd.read_csv(data_dir / "seasons.csv", encoding=CSV_ENCODING, low_memory=False)
+        if "season" in seasons.columns:
+            seasons["season"] = seasons["season"].dropna().astype(str).str.strip()
         # Social columns are now part of teams.csv
         teams_socials = teams
     except Exception as exc:

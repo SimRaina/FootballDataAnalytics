@@ -80,6 +80,35 @@ class ApplicationSmokeTest(unittest.TestCase):
 
         self.assertFalse(list(app.exception))
 
+    def test_epl_seasons_page_shows_historical_metadata(self):
+        app = AppTest.from_file(str(PROJECT_ROOT / "pages" / "4_Seasons.py"), default_timeout=30)
+        app.run()
+
+        league_selectors = [
+            selectbox for selectbox in app.selectbox
+            if selectbox.label == "Choose League"
+        ]
+        self.assertTrue(league_selectors)
+        league_selectors[0].select("EPL")
+        app.run()
+
+        self.assertFalse(list(app.exception))
+        season_selectors = [
+            selectbox for selectbox in app.selectbox
+            if selectbox.label == "Select Season"
+        ]
+        self.assertTrue(season_selectors)
+
+        seasons = pd.read_csv(
+            PROJECT_ROOT / "data" / "epl" / "seasons.csv",
+            encoding="latin-1",
+        )
+        expected = sorted(
+            seasons["season"].dropna().astype(str).unique().tolist(),
+            reverse=True,
+        )
+        self.assertEqual(list(season_selectors[0].options), expected)
+
     def test_epl_roster_contains_new_and_removes_requested_teams(self):
         teams = pd.read_csv(
             PROJECT_ROOT / "data" / "epl" / "teams.csv",
