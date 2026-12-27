@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-from utils.loader import load_data, get_current_season, get_available_seasons, get_completed_matches, get_configured_league, get_players_for_season
+from utils.loader import load_data, get_current_season, get_available_seasons, get_completed_matches, get_players_for_season, render_league_selector
 from utils.standings import calculate_standings
 from utils.styles import apply_dark_theme
 
@@ -8,7 +8,7 @@ st.set_page_config(page_title="Standings", layout="wide")
 
 apply_dark_theme()
 
-league_config = get_configured_league()
+league_config = render_league_selector(location="sidebar")
 st.title(f"🏆 {league_config.get('display_name', league_config['league_name'])} Standings")
 
 teams, players, matches, seasons, teams_socials = load_data(league_config=league_config)

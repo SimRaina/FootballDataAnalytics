@@ -1,10 +1,12 @@
 import streamlit as st
 import plotly.express as px
 import pandas as pd
-from utils.loader import load_data, get_current_season, get_configured_league, get_available_seasons, get_players_for_season
+from utils.loader import load_data, get_current_season, get_available_seasons, get_players_for_season, render_league_selector
 from utils.stats import get_top_scorers, get_top_assists, get_efficiency_stats, get_assists_per_90, get_goalkeeper_stats
 
 st.set_page_config(page_title="Analytics & Statistics", layout="wide")
+
+league_config = render_league_selector(location="sidebar")
 
 st.markdown("""
     <style>
@@ -22,7 +24,6 @@ st.markdown("""
 
 st.title("📊 Analytics & Statistics")
 
-league_config = get_configured_league()
 teams, players, matches, seasons, teams_socials = load_data(league_config=league_config)
 current_season = get_current_season(league_config)
 

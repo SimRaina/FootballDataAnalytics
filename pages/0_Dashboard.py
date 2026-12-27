@@ -1,11 +1,13 @@
 import streamlit as st
 import pandas as pd
-from utils.loader import load_data, get_current_season, get_configured_league, get_players_for_season
+from utils.loader import load_data, get_current_season, get_players_for_season, render_league_selector
 from utils.standings import calculate_standings
-from utils.components import display_match_result, render_announcements
+from utils.components import display_match_result
 
 
 st.set_page_config(page_title="Dashboard", layout="wide")
+
+league_config = render_league_selector(location="sidebar")
 
 st.markdown("""
     <style>
@@ -29,14 +31,12 @@ st.markdown("""
     </style>
 """, unsafe_allow_html=True)
 
-teams, players, matches, seasons, teams_socials = load_data()
-players = get_players_for_season(players, get_current_season())
-league_config = get_configured_league()
-current_season = get_current_season()
+teams, players, matches, seasons, teams_socials = load_data(league_config=league_config)
+current_season = get_current_season(league_config)
+players = get_players_for_season(players, current_season)
 
 st.title(f"{league_config.get('emoji', '⚽')} {league_config.get('display_name', league_config['league_name'])} Dashboard")
 st.markdown(f"**Season:** {current_season}")
-render_announcements(league_config)
 
 # ============= METRICS SECTION =============
 st.markdown("---")

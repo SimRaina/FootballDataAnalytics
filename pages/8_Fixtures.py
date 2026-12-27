@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-from utils.loader import load_data, get_current_season, get_completed_matches, get_upcoming_matches
+from utils.loader import load_data, get_current_season, get_completed_matches, get_upcoming_matches, render_league_selector
 from utils.styles import apply_dark_theme
 from utils.components import display_matches_table
 
@@ -8,10 +8,11 @@ st.set_page_config(page_title="Fixtures", layout="wide")
 
 apply_dark_theme()
 
+league_config = render_league_selector(location="sidebar")
 st.title("🗓️ Fixtures & Results")
 
-teams, players, matches, seasons, teams_socials = load_data()
-current_season = get_current_season()
+teams, players, matches, seasons, teams_socials = load_data(league_config=league_config)
+current_season = get_current_season(league_config)
 
 # Filter matches by season
 completed = get_completed_matches(matches, current_season).sort_values("date", ascending=False)

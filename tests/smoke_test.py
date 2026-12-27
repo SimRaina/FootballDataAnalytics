@@ -11,6 +11,24 @@ sys.path.insert(0, str(PROJECT_ROOT))
 
 
 class ApplicationSmokeTest(unittest.TestCase):
+    def test_landing_page_has_league_selector(self):
+        app = AppTest.from_file(str(PROJECT_ROOT / "app.py"), default_timeout=30)
+        app.run()
+
+        self.assertFalse(list(app.exception))
+        selectors = [
+            selectbox for selectbox in app.selectbox
+            if selectbox.label == "Choose League & Season"
+        ]
+        self.assertTrue(selectors, "Landing page did not contain the league selector")
+        self.assertIn("ISL", selectors[0].options)
+        self.assertIn("EPL", selectors[0].options)
+        league_message = [
+            item for item in app.info
+            if "You are currently viewing the app with League:" in item.value
+        ]
+        self.assertTrue(league_message)
+
     def test_all_app_pages_load_without_errors(self):
         page_files = [PROJECT_ROOT / "app.py"]
         page_files.extend(sorted((PROJECT_ROOT / "pages").glob("*.py")))
@@ -47,6 +65,41 @@ class ApplicationSmokeTest(unittest.TestCase):
             .dropna().astype(str).unique()
         )
         self.assertEqual(set(team_selectors[0].options), expected)
+
+    def test_epl_team_page_handles_missing_logos(self):
+        app = AppTest.from_file(str(PROJECT_ROOT / "pages" / "2_Teams.py"), default_timeout=30)
+        app.run()
+
+        league_selectors = [
+            selectbox for selectbox in app.selectbox
+            if selectbox.label == "Choose League & Season"
+        ]
+        self.assertTrue(league_selectors)
+        league_selectors[0].select("EPL")
+        app.run()
+
+        self.assertFalse(list(app.exception))
+
+    def test_epl_roster_contains_new_and_removes_requested_teams(self):
+        teams = pd.read_csv(
+            PROJECT_ROOT / "data" / "epl" / "teams.csv",
+            encoding="latin-1",
+        )
+        team_names = set(teams["team_name"].astype(str))
+        for _, team in teams.iterrows():
+            logo_path = Path(PROJECT_ROOT / "data" / "epl") / str(team["logo_path"])
+            self.assertTrue(logo_path.exists(), f"Missing EPL logo: {logo_path}")
+
+        self.assertIn("Hull City", team_names)
+        self.assertIn("Coventry City", team_names)
+        self.assertIn("Leeds United", team_names)
+        for removed_team in (
+            "West Ham United",
+            "Wolverhampton Wanderers",
+            "Leicester City",
+            "Southampton",
+        ):
+            self.assertNotIn(removed_team, team_names)
 
     def test_churchill_brothers_players_match_team_name_and_season(self):
         from utils.loader import get_current_season, get_players_for_season, load_data

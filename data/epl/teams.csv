@@ -1,0 +1,20 @@
+team_id,team_name,city,logo_path,coach,stadium,website
+1,Arsenal,London,assets/arsenal.png,Mikel Arteta,Emirates Stadium,https://www.arsenal.com
+2,Aston Villa,Birmingham,assets/astonvilla.png,Unai Emery,Villa Park,https://www.avfc.co.uk
+3,Bournemouth,Bournemouth,assets/bournemouth.png,Andoni Iraola,Vitality Stadium,https://www.afcb.co.uk
+4,Brentford,London,assets/brentford.png,Thomas Frank,Gtech Community Stadium,https://www.brentfordfc.com
+5,Brighton & Hove Albion,Brighton,assets/brighton.png,Fabian Hurzeler,Amex Stadium,https://www.brightonandhovealbion.com
+6,Chelsea,London,assets/chelsea.png,Enzo Maresca,Stamford Bridge,https://www.chelseafc.com
+7,Crystal Palace,London,assets/palace.png,Oliver Glasner,Selhurst Park,https://www.cpfc.co.uk
+8,Everton,Liverpool,assets/everton.png,David Moyes,Hill Dickinson Stadium,https://www.evertonfc.com
+9,Fulham,London,assets/fulham.png,Marco Silva,Craven Cottage,https://www.fulhamfc.com
+10,Ipswich Town,Ipswich,assets/ipswich.png,Kieran McKenna,Portman Road,https://www.itfc.co.uk
+11,Hull City,Hull,assets/hull.png,Sergej Jakirovic,MKM Stadium,https://www.wearehullcity.co.uk
+12,Liverpool,Liverpool,assets/liverpool.png,Arne Slot,Anfield,https://www.liverpoolfc.com
+13,Manchester City,Manchester,assets/mancity.png,Pep Guardiola,Etihad Stadium,https://www.mancity.com
+14,Manchester United,Manchester,assets/manunited.png,Ruben Amorim,Old Trafford,https://www.manutd.com
+15,Newcastle United,Newcastle,assets/newcastle.png,Eddie Howe,St James' Park,https://www.newcastleunited.com
+16,Nottingham Forest,Nottingham,assets/forest.png,Nuno Espirito Santo,City Ground,https://www.nottinghamforest.co.uk
+17,Coventry City,Coventry,assets/coventry.png,Frank Lampard,Coventry Building Society Arena,https://www.ccfc.co.uk
+18,Tottenham Hotspur,London,assets/spurs.png,Ange Postecoglou,Tottenham Hotspur Stadium,https://www.tottenhamhotspur.com
+19,Leeds United,Leeds,assets/leeds.png,Daniel Farke,Elland Road,https://www.leedsunited.com

@@ -1,9 +1,10 @@
 import streamlit as st
 import pandas as pd
-from utils.loader import load_data, get_current_season
+from utils.loader import load_data, get_current_season, render_league_selector
 
-teams, players, matches, seasons, teams_socials = load_data()
-current_season = get_current_season()
+league_config = render_league_selector(location="sidebar")
+teams, players, matches, seasons, teams_socials = load_data(league_config=league_config)
+current_season = get_current_season(league_config)
 
 st.markdown("""
     <style>

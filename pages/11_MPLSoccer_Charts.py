@@ -4,9 +4,11 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import json
-from utils.loader import load_data, get_current_season, get_configured_league
+from utils.loader import load_data, get_current_season, render_league_selector
 
 st.set_page_config(page_title="MPLSoccer Charts", layout="wide")
+
+league_config = render_league_selector(location="sidebar")
 
 st.markdown("""
     <style>
@@ -28,14 +30,16 @@ st.markdown("""
 st.title("⚽ MPLSoccer Charts")
 st.markdown("**Advanced football analytics and visualizations using MPLSoccer**")
 
-league_config = get_configured_league()
 teams, players, matches, seasons, teams_socials = load_data(league_config=league_config)
 current_season = get_current_season(league_config)
 
-# Load ISL table data
+# Load optional league standings progression data
 @st.cache_data
 def load_isl_table():
-    with open(Path(league_config.get("data_dir", "data/isl")) / "isl_table.json", "r") as f:
+    table_path = Path(league_config.get("data_dir", "data")) / "isl_table.json"
+    if not table_path.exists():
+        return {}
+    with table_path.open("r", encoding="utf-8") as f:
         return json.load(f)
 
 # Tab-based layout
@@ -49,7 +53,7 @@ tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs([
 ])
 
 with tab1:
-    st.subheader("📈 Bumpy Chart - ISL Team Standings Progression")
+    st.subheader(f"📈 Bumpy Chart - {league_config['league_name']} Team Standings Progression")
     
     isl_table = load_isl_table()
     
@@ -102,7 +106,7 @@ with tab1:
         ))
     
     fig.update_layout(
-        title="ISL Team Standings Progression Across Seasons",
+        title=f"{league_config['league_name']} Team Standings Progression Across Seasons",
         xaxis_title="Season",
         yaxis_title="League Position",
         hovermode="x unified",

@@ -1,0 +1,20 @@
+player_id,season,name,team,position,goals,assists,minutes,nationality,age
+1,2025-26,Bukayo Saka,Arsenal,Forward,0,0,0,England,23
+2,2025-26,Ollie Watkins,Aston Villa,Forward,0,0,0,England,29
+3,2025-26,Justin Kluivert,Bournemouth,Forward,0,0,0,Netherlands,26
+4,2025-26,Bryan Mbeumo,Brentford,Forward,0,0,0,Cameroon,25
+5,2025-26,Joao Pedro,Brighton & Hove Albion,Forward,0,0,0,Brazil,23
+6,2025-26,Cole Palmer,Chelsea,Midfielder,0,0,0,England,22
+7,2025-26,Jean-Philippe Mateta,Crystal Palace,Forward,0,0,0,France,27
+8,2025-26,Dominic Calvert-Lewin,Everton,Forward,0,0,0,England,28
+9,2025-26,Alex Iwobi,Fulham,Midfielder,0,0,0,Nigeria,29
+10,2025-26,Liam Delap,Ipswich Town,Forward,0,0,0,England,22
+11,2025-26,Joe Gelhardt,Hull City,Forward,0,0,0,England,23
+12,2025-26,Mohamed Salah,Liverpool,Forward,0,0,0,Egypt,32
+13,2025-26,Erling Haaland,Manchester City,Forward,0,0,0,Norway,24
+14,2025-26,Bruno Fernandes,Manchester United,Midfielder,0,0,0,Portugal,30
+15,2025-26,Alexander Isak,Newcastle United,Forward,0,0,0,Sweden,25
+16,2025-26,Chris Wood,Nottingham Forest,Forward,0,0,0,New Zealand,33
+17,2025-26,Haji Wright,Coventry City,Forward,0,0,0,United States,27
+18,2025-26,Son Heung-min,Tottenham Hotspur,Forward,0,0,0,South Korea,33
+19,2025-26,Patrick Bamford,Leeds United,Forward,0,0,0,England,31

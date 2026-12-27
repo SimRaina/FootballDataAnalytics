@@ -1,6 +1,6 @@
 # ⚽ Football Analytics Dashboard
 
-A multi-page Streamlit dashboard for football analytics with support for Indian Super League. The app currently includes a full sample dataset for the Indian Super League (ISL).
+A multi-page Streamlit dashboard for football analytics with support for Indian Super League. The app currently includes a full sample dataset for the Indian Super League (ISL). The sidebar league selector is backed by `config/league_config.json`, so additional leagues can be enabled with their own data directories.
 
 ## ✨ What’s included
 
@@ -38,6 +38,16 @@ The app also supports optional league-specific files such as isl_table.json for 
 ## 🏆 Supported leagues
 
 - ISL
+- EPL
+
+The EPL sample currently contains the 2025-26 team roster and a small match fixture set. Replace or extend the CSV files under `data/epl` with verified historical or live-season records.
+
+## Adding another league
+
+1. Create a new directory under `data/`, such as `data/epl`.
+2. Add `teams.csv`, `players.csv`, `matches.csv`, and `seasons.csv` to that directory.
+3. Add a league entry under `"leagues"` in `config/league_config.json` with its `league_name`, `default_season`, `data_dir`, and optional metadata.
+4. Restart or rerun the Streamlit app. The league appears in the sidebar dropdown and its CSV data is loaded on every page.
 
 ## 🚀 Getting started
 

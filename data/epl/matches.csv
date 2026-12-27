@@ -1,0 +1,6 @@
+match_id,season,home_team,away_team,home_goals,away_goals,date,venue,gameweek,match_status
+1,2025-26,Arsenal,Manchester United,0,0,16-08-2025,Emirates Stadium,1,upcoming
+2,2025-26,Manchester City,Tottenham Hotspur,0,0,16-08-2025,Etihad Stadium,1,upcoming
+3,2025-26,Liverpool,Bournemouth,0,0,17-08-2025,Anfield,1,upcoming
+4,2025-26,Chelsea,Crystal Palace,0,0,17-08-2025,Stamford Bridge,1,upcoming
+5,2025-26,Newcastle United,Aston Villa,0,0,17-08-2025,St James' Park,1,upcoming

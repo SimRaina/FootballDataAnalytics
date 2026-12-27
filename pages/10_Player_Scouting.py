@@ -8,9 +8,11 @@ from reportlab.lib.units import inch
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER, TA_LEFT, TA_RIGHT
-from utils.loader import load_data, get_current_season, get_available_seasons, get_players_for_season
+from utils.loader import load_data, get_current_season, get_available_seasons, get_players_for_season, render_league_selector
 
 st.set_page_config(page_title="Player Scouting", layout="wide")
+
+league_config = render_league_selector(location="sidebar")
 
 st.markdown("""
     <style>
@@ -48,8 +50,8 @@ def safe_int(value, default=0):
         return default
 
 # Load data
-teams, players, matches, seasons, teams_socials = load_data()
-current_season = get_current_season()
+teams, players, matches, seasons, teams_socials = load_data(league_config=league_config)
+current_season = get_current_season(league_config)
 
 # Define competencies based on position
 COMPETENCIES = {

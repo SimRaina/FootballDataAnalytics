@@ -1,18 +1,22 @@
 import streamlit as st
-from utils.loader import get_configured_league
-from utils.components import render_announcements
+from utils.loader import render_league_selector
 
 st.set_page_config(
-    page_title="Football Analytics Dashboard",
+    page_title="Football Data Analytics Dashboard",
     page_icon="⚽",
     layout="wide",
 )
 
+league_config = render_league_selector(location="sidebar")
+
 # ── Landing page content ────────────────────────────────────────────────
 st.title("⚽ Football Data Analytics Dashboard")
 st.markdown(
-    "### Welcome to the Indian Super League Analytics Platform!"
+    "### Welcome to Football Analytics Platform!"
 )
-st.info("Use the sidebar to navigate between pages. All data is for the Indian Super League (ISL).")
-render_announcements(get_configured_league())
+selected_league = league_config["league_name"]
+st.info(
+    f"You are currently viewing the app with League: {selected_league} selected. "
+    "Please change to your desired League on the left sidebar."
+)
 

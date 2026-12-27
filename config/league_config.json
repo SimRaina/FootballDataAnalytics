@@ -1,6 +1,23 @@
 {
   "current_league": "ISL",
   "leagues": {
+    "EPL": {
+      "league_name": "EPL",
+      "season": "2025-26",
+      "default_season": "2025-26",
+      "data_dir": "data/epl",
+      "team_name_aliases": {},
+      "minimum_efficiency_minutes": 500,
+      "leaderboard_limit": 15,
+      "metadata": {
+        "display_name": "English Premier League",
+        "page_title": "EPL Dashboard",
+        "emoji": "🇬🇧",
+        "subtitle": "Premier League football data, team analysis, player statistics, and match tracking.",
+        "accent_color": "#3D195B",
+        "accent_color_light": "rgba(61, 25, 91, 0.2)"
+      }
+    },
     "ISL": {
       "league_name": "ISL",
       "season": "2026-27",
@@ -20,21 +37,7 @@
         "emoji": "⚽",
         "subtitle": "Your complete platform for Indian Super League data analysis, team evaluation, and professional scouting.",
         "accent_color": "#228B22",
-        "accent_color_light": "rgba(34, 139, 34, 0.2)",
-        "announcements": [
-          {
-            "type": "warning",
-            "text": "Jamshedpur FC withdrew from the ISL."
-          },
-          {
-            "type": "warning",
-            "text": "Mohammedan SC got relegated."
-          },
-          {
-            "type": "success",
-            "text": "Churchill Brothers SC Goa got promoted to the ISL."
-          }
-        ]
+        "accent_color_light": "rgba(34, 139, 34, 0.2)"
       }
     }
   }

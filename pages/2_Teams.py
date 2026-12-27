@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 import os
 from pathlib import Path
-from utils.loader import load_data, get_players_for_season, get_current_season, get_configured_league
+from utils.loader import load_data, get_players_for_season, get_current_season, render_league_selector
 from utils.components import _resolve_logo_path
 from utils.standings import calculate_standings, get_team_stats
 from utils.stats import get_recent_form, get_head_to_head
@@ -28,6 +28,8 @@ def safe_int(value, default=0):
 
 st.set_page_config(page_title="Teams", layout="wide")
 
+league_config = render_league_selector(location="sidebar")
+
 st.markdown("""
     <style>
     body {
@@ -44,9 +46,8 @@ st.markdown("""
 
 st.title("🏟️ Teams")
 
-teams, players, matches, seasons, teams_socials = load_data()
-current_season = get_current_season()
-league_config = get_configured_league()
+teams, players, matches, seasons, teams_socials = load_data(league_config=league_config)
+current_season = get_current_season(league_config)
 league_data_dir = Path(league_config.get("data_dir", "data/isl"))
 
 # Add cache clearing button in sidebar for debugging

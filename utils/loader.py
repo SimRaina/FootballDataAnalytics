@@ -50,6 +50,20 @@ def render_league_selector(location="top"):
         st.session_state.selected_league = get_configured_league()["league_name"]
 
     if location == "sidebar":
+        st.sidebar.markdown(
+            """
+            <style>
+            [data-testid="stSidebarContent"] {
+                display: flex;
+                flex-direction: column;
+            }
+            [data-testid="stSidebarNav"] {
+                order: 99;
+            }
+            </style>
+            """,
+            unsafe_allow_html=True,
+        )
         selected_name = st.sidebar.selectbox(
             "Choose League & Season",
             names,
@@ -172,9 +186,10 @@ def load_data(force_csv=False, league_config=None):
         )
         st.stop()
 
-    # Pickle cache is skipped on Cloud (ephemeral filesystem + category-dtype
-    # serialization issues) and relied on only locally for speed.
-    use_pickle = not _is_cloud_env()
+    # CSV files are the source of truth. Do not reuse processed.pkl locally:
+    # adding or changing logo/roster fields can otherwise leave stale data in
+    # an existing running session.
+    use_pickle = False
     processed_cache = data_dir / "processed.pkl"
 
     if use_pickle and processed_cache.exists() and not force_csv:

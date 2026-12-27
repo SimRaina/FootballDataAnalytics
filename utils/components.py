@@ -10,32 +10,24 @@ import pandas as pd
 _PROJECT_ROOT = Path(__file__).parent.parent
 
 
-def render_announcements(league_config):
-    """Render season announcements from the active league configuration."""
-    metadata = league_config.get("metadata", {})
-    announcements = metadata.get("announcements", [])
-    if not announcements:
-        return
-
-    st.markdown("### 📢 Season Announcements")
-    for announcement in announcements:
-        text = announcement.get("text", "")
-        if not text:
-            continue
-
-        announcement_type = announcement.get("type", "info")
-        if announcement_type == "warning":
-            st.warning(text)
-        elif announcement_type == "success":
-            st.success(text)
-        elif announcement_type == "error":
-            st.error(text)
-        else:
-            st.info(text)
 
 
 def _resolve_logo_path(logo_path, league_data_dir=None):
     """Resolve a team logo path relative to the active league data directory."""
+    if logo_path is None:
+        return None
+    try:
+        if pd.isna(logo_path):
+            return None
+    except (TypeError, ValueError):
+        return None
+
+    if isinstance(logo_path, Path):
+        logo_path = str(logo_path)
+    if not isinstance(logo_path, str):
+        return None
+
+    logo_path = logo_path.strip()
     if not logo_path:
         return None
 
